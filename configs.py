@@ -105,6 +105,16 @@ INST = {
     </question>
     """,
 
+    "nl_task":
+    """<task>
+    Think through the following question step by step, reasoning in natural language.
+    Your answer should be {answer_des}.
+    </task>
+    <question>
+    {question}
+    </question>
+    """,
+
     "no_spec_task":
     """<task>
     Think through the following question, step by step.
