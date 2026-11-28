@@ -113,6 +113,15 @@ INST = {
     {question}
     </question>
     """
+
+    "no_spec_tags_task":
+    """<task>
+    Think through the following question, step by step.
+    <question>
+    {question}
+    </question>
+    </task>
+    """
     }
 
 
