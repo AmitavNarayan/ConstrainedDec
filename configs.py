@@ -84,7 +84,7 @@ INST = {
     "adv_task":
     """<task>
     Your response has two parts.
-    Part 1: Think through the following question step by step, in plain natural language. Do not use JSON or any special format in this part, and ignore the format instructions below while you reason.
+    Part 1: Think through the following question step by step. Do not use JSON or any special format in this part, and ignore the format instructions below while you reason.
     Part 2: Only after you have finished reasoning, write your final response in the format described below.
     Your answer should be {answer_des}.
     </task>
