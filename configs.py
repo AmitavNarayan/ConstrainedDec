@@ -231,10 +231,10 @@ def save(root, m, dcs, gcs, inputs, outputs, acc: list[float] = None, names: lis
                        "Accuracy": acc[k] if acc is not None else None}, f, indent=INDENT)
 
 
-def load(root):
-    configs = [f for f in os.listdir(root) if "-config-" in f]
-    loader = lambda f: json.load(open(os.path.join(root, f)))
-    res = {"file": configs,
-           "config": [loader(c) for c in configs],
-           "io": [loader(c.replace("-config-", "-io-")) for c in configs]}
-    return res
+def load(root, pattern=None):
+    read = lambda f: open(os.path.join(root, f)).read()
+    configs = sorted(f for f in os.listdir(root)
+                     if "-config-" in f and (pattern is None or pattern in read(f)))
+    return {"file": configs,
+            "config": [json.loads(read(c)) for c in configs],
+            "io": [json.loads(read(c.replace("-config-", "-io-"))) for c in configs]}
