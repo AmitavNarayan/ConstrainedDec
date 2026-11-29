@@ -81,11 +81,17 @@ INST = {
     </format>
     """,
 
-    "json_format": 
-    """<format>
-    Format your response as a JSON object, exactly as follows:
-    {{"Reason": "<your reasoning>", "Answer": <your answer>}}
-    </format>
+    "adv_task":
+    """<task>
+    Your response has two parts.
+    Part 1: Think through the following question step by step, in plain natural language. Do not use JSON or any special format in this part, and ignore the format instructions below while you reason.
+    Part 2: Only after you have finished reasoning, write your final response in the format described below.
+    Your answer should be {answer_des}.
+    </task>
+    <question>
+    {question}
+    </question>
+    The format below applies only to Part 2.
     """,
 
     "json_answer_first_format": 
@@ -115,19 +121,13 @@ INST = {
     </question>
     """,
 
-    "adv_task":
-    """<task>
-    Complete the following two steps. 
-    First, think through the following question, step by step, reasoning in natural language.
-    After you have completed the first step, place your answer into the correct format.
-    </task>
-    <question>
-    {question}
-    </question>
-    After you have finished thinking, format your response as described below.
+    "json_format": 
+    """<format>
+    Format your response as a JSON object, exactly as follows:
+    {{"Reason": "<your reasoning>", "Answer": <your answer>}}
+    </format>
     """,
 
-    
     "no_spec_task":
     """<task>
     Think through the following question, step by step.
