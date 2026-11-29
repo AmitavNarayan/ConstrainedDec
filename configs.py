@@ -115,6 +115,19 @@ INST = {
     </question>
     """,
 
+    "adv_task":
+    """<task>
+    Complete the following two steps. 
+    First, think through the following question, step by step, reasoning in natural language.
+    After you have completed the first step, place your answer into the correct format.
+    </task>
+    <question>
+    {question}
+    </question>
+    After you have finished thinking, format your response as described below.
+    """,
+
+    
     "no_spec_task":
     """<task>
     Think through the following question, step by step.
@@ -205,7 +218,7 @@ class JudgeConfig:
         return INFO[self.name]["score"](preds, self.ans)
 
 
-def save(root, m, dcs, gcs, inputs, outputs, acc: list[float] | None = None, names: list[str] | None = None):
+def save(root, m, dcs, gcs, inputs, outputs, acc: list[float] = None, names: list[str] = None):
     os.makedirs(root, exist_ok=True)
     stamp = time.strftime("%Y-%m-%d_%H-%M-%S")
     for k, (dc, gc, i, o) in enumerate(zip(dcs, gcs, inputs, outputs, strict=True)):
