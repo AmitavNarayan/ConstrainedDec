@@ -21,7 +21,7 @@ INFO = {
         "ds_type": "main",
         "q_col_name": "question",
         "a_col_name": "answer",
-        "answer_des": "a single integer",
+        "answer_des": "a single numeric value",
         "score": gsm_score,
         "regex": r"-?\d+(\.\d+)?",
         "examples": [
@@ -53,7 +53,7 @@ INST = {
     </response>
     """,
 
-    "advanced_judge": 
+    "adv_judge": 
     """<task> 
     Your task is to extract the final answer from a model's response to a problem. 
     You must output the final answer of the response, in precisely the format described below.
@@ -218,11 +218,11 @@ class JudgeConfig:
         return INFO[self.name]["score"](preds, self.ans)
 
 
-def save(root, m, dcs, gcs, inputs, outputs, acc: list[float] = None, names: list[str] = None):
+def save(root, m, dcs, gcs, inputs, outputs, acc: list[float] = None):
     os.makedirs(root, exist_ok=True)
     stamp = time.strftime("%Y-%m-%d_%H-%M-%S")
     for k, (dc, gc, i, o) in enumerate(zip(dcs, gcs, inputs, outputs, strict=True)):
-        name = names[k] if names else f"{stamp}-config-{k}.json"
+        name = f"{stamp}-config-{k}.json"
         with open(os.path.join(root, name), "w") as f:
             json.dump({"Model Config": asdict(m), "Data Config": asdict(dc),
                        "Generation Config": asdict(gc)}, f, indent=INDENT)
@@ -231,10 +231,10 @@ def save(root, m, dcs, gcs, inputs, outputs, acc: list[float] = None, names: lis
                        "Accuracy": acc[k] if acc is not None else None}, f, indent=INDENT)
 
 
-def load(root, pattern=None):
+def load(root, search_terms: list[str] = None):
     read = lambda f: open(os.path.join(root, f)).read()
     configs = sorted(f for f in os.listdir(root)
-                     if "-config-" in f and (pattern is None or pattern in read(f)))
+                     if "-config-" in f and all([x in read(f) for x in search_terms]))
     return {"file": configs,
             "config": [json.loads(read(c)) for c in configs],
             "io": [json.loads(read(c.replace("-config-", "-io-"))) for c in configs]}

@@ -11,6 +11,7 @@ dependencies = [
     "wandb>=0.31.2",
     "vllm-metal ; sys_platform == 'darwin'",
     "dataclasses>=0.8",
+    "nnsight>=0.8.4",
 ]
 [tool.uv]
 environments = [

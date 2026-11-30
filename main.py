@@ -17,7 +17,7 @@ if __name__ == "__main__":
     parser.add_argument("--num-gpus", type=int, default=1)
     parser.add_argument("--max-model-len", type=int)
     parser.add_argument("--name", default="gsm")
-    parser.add_argument("--pattern")
+    parser.add_argument("--search-terms")
     args = parser.parse_args()
 
     root = DIRS[args.dir]
@@ -26,7 +26,7 @@ if __name__ == "__main__":
 
     gen = Generator(m)
     if args.judge:
-        res = load(root, pattern=args.pattern)
+        res = load(root, search_terms = arg.search_terms)
         msgs = args.prompts[0].split(",")
         dcs = [JudgeConfig(msgs, **{k: c["Data Config"][k] for k in ("name", "split", "max_idx", "answer_des")})
                for c in res["config"]]
