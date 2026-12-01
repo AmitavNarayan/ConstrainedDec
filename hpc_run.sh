@@ -7,4 +7,5 @@ uv run --env-file .env python -m main \
   --model-origin qwen \
   --dir hpc \
   --name my_math \
-  --temp 0.0 
+  --temp 0.5 \
+  --max-val -4
