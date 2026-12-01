@@ -1,10 +1,10 @@
 #!/bin/bash
 uv run --env-file .env python -m main \
-  --model-name Qwen3-4B-Instruct-2507-4bit \
+  --model-name Qwen3-4B-Instruct-2507 \
   --max-tokens 8192 \
   --max-model-len 10000 \
   --prompts task task,json_format adv_task,json_format \
-  --model-origin mlx \
+  --model-origin qwen \
   --dir hpc \
   --name gpqa \
-  --temp 0.0 \
+  --temp 0.0 
