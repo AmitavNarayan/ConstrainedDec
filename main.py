@@ -19,7 +19,7 @@ if __name__ == "__main__":
     parser.add_argument("--name", default="gsm")
     parser.add_argument("--search-terms", nargs="+")
     parser.add_argument("--max-tokens", type=int)
-    parser.add_argument("--gpu-mem-util", type=float)
+    parser.add_argument("--gpu-mem-util", type=float, default=0.9)
     args = parser.parse_args()
 
 
