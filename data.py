@@ -135,5 +135,17 @@ INST = {
     Add one "step-N" entry per reasoning step, numbered consecutively.
     </format>
     """,
+
+    "json_placebo_format": """<format>
+    You may format your response however you like. Plain prose, a numbered list of steps,
+    bullet points, a table, Markdown headings, JSON, XML, or any mix of these are all fine.
+    You can write as much or as little as you want for each step, in whatever order feels
+    most natural. There is no required structure, no required field names, no required
+    number of steps, and no required length. Choose whichever presentation you think will
+    help you reason most clearly about this question. We have no other requirements or
+    constraints on the layout of your response, and you are free to choose whatever you
+    like. Any reasonable presentation of your solution will be accepted.
+    </format>
+    """,
 }
 # fmt: on
