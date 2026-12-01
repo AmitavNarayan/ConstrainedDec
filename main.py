@@ -22,6 +22,7 @@ if __name__ == "__main__":
     parser.add_argument("--gpu-mem-util", type=float)
     args = parser.parse_args()
 
+
     root = DIRS[args.dir]
     m = ModelConfig(
         origin=args.model_origin,
