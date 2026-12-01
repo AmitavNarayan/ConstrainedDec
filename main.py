@@ -20,6 +20,7 @@ if __name__ == "__main__":
     parser.add_argument("--search-terms", nargs="+")
     parser.add_argument("--max-tokens", type=int)
     parser.add_argument("--gpu-mem-util", type=float, default=0.9)
+    parser.add_argument("--temp", type=float, default=0.0)
     args = parser.parse_args()
 
 
@@ -47,6 +48,7 @@ if __name__ == "__main__":
             GenConfig(
                 regex_name=dc.name,
                 max_tokens=args.max_tokens,
+                temp=args.temp
             )
             for dc in dcs
         ]
@@ -70,6 +72,6 @@ if __name__ == "__main__":
             PredConfig(p.split(","), name=args.name, max_idx=args.max_val)
             for p in args.prompts
         ]
-        gcs = [GenConfig(max_tokens=args.max_tokens) for _ in dcs]
+        gcs = [GenConfig(max_tokens=args.max_tokens, temp=args.temp) for _ in dcs]
         inputs, outputs = gen.generate([dc.prompts() for dc in dcs], gcs)
         save(root, m, dcs, gcs, inputs, outputs)
