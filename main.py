@@ -15,11 +15,11 @@ if __name__ == "__main__":
     parser.add_argument("--model-origin", default="allen")
     parser.add_argument("--judge", action="store_true")
     parser.add_argument("--num-gpus", type=int, default=1)
-    parser.add_argument("--max-model-len", type=int)
+    parser.add_argument("--max-model-len", type=int, default=8192)
     parser.add_argument("--name", default="gsm")
     parser.add_argument("--search-terms", nargs="+")
     parser.add_argument("--max-tokens", type=int)
-    parser.add_argument("--gpu-mem-util", type=float)
+    parser.add_argument("--gpu-mem-util", type=float, default=0.9)
     args = parser.parse_args()
 
 

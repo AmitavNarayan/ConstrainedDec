@@ -166,7 +166,7 @@ class ModelConfig:
     name: str = None
     origin: str = None
     max_model_len: int = None
-    gpu_mem_util: float = 0.9
+    gpu_mem_util: float = None
     num_gpus: int = 1
     lora: str = None
 
