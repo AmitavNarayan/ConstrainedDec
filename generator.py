@@ -2,7 +2,9 @@ from configs import *
 from vllm import LLM, SamplingParams
 from vllm.sampling_params import StructuredOutputsParams
 import random
-MAX_SEED = 2**32-1
+
+MAX_SEED = 2**32 - 1
+
 
 class Generator:
     def __init__(self, m: ModelConfig):
@@ -12,7 +14,7 @@ class Generator:
             max_model_len=m.max_model_len,
             gpu_memory_utilization=m.gpu_mem_util,
             tensor_parallel_size=m.num_gpus,
-            seed=random.randint(0, MAX_SEED)
+            seed=random.randint(0, MAX_SEED),
         )
 
     def generate(self, msg_contents: list[list[str]], gcs: list[GenConfig]):

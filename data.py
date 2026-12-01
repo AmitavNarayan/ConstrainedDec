@@ -65,6 +65,7 @@ INST = {
     Format your response as a JSON object, exactly as follows:
     {{"Answer": <your answer>, "Reason": "<your reasoning>"}}
     </format>
+
     """,
     "task": """<task>
     Think through the following question, step by step.
@@ -104,6 +105,15 @@ INST = {
     {question}
     </question>
     </task>
+    """,
+
+     "json_hard_format": """<format>
+    Format your response as a JSON object, exactly as follows:
+    {{"Reason": "<your reasoning>", 
+    "Units": "<any units required>", 
+    "Question": "<the question, restated>",
+    "Answer": <your answer>}}
+    </format>
     """,
 }
 # fmt: on

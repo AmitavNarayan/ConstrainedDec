@@ -58,9 +58,7 @@ class PredConfig:
         ]
 
 
-def save(
-    root, m, dcs, gcs, inputs, outputs, save_dir: str = None
-):
+def save(root, m, dcs, gcs, inputs, outputs, save_dir: str = None):
     path = os.path.join(root, save_dir)
     os.makedirs(path, exist_ok=True)
     stamp = time.strftime("%Y-%m-%d_%H-%M-%S")
