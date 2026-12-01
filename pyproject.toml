@@ -12,6 +12,7 @@ dependencies = [
     "vllm-metal ; sys_platform == 'darwin'",
     "dataclasses>=0.8",
     "nnsight>=0.8.4",
+    "pipenv>=2026.10.4",
 ]
 [tool.uv]
 environments = [

@@ -1,0 +1,26 @@
+{
+    "Model Config": {
+        "name": "Qwen3-4B-Instruct-2507-4bit",
+        "origin": "mlx",
+        "max_model_len": 8192,
+        "gpu_mem_util": null,
+        "num_gpus": 1,
+        "lora": null
+    },
+    "Data Config": {
+        "msgs": [
+            "task",
+            "json_format"
+        ],
+        "name": "gsm_p2",
+        "split": "test",
+        "num_samples": 100,
+        "answer_des": "a single numeric value",
+        "shuffle": false
+    },
+    "Generation Config": {
+        "max_tokens": 2048,
+        "temp": 0.0,
+        "regex_name": null
+    }
+}
