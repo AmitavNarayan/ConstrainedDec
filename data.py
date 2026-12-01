@@ -89,7 +89,9 @@ INFO["gpqa"] = {
     ],
 }
 
+# fmt: off
 INST = {
+
     "judge": """Given a task and a response, extract the answer from the response.
     The answer should be in the form described by the task, but should not be modified
     in any other way. Do not solve the original task. Do not use outside knowledge.
@@ -101,6 +103,7 @@ INST = {
     {response}
     </response>
     """,
+
     "adv_judge": """<task> 
     Your task is to extract the final answer from a model's response to a problem. 
     You must output the final answer of the response, in precisely the format described below.
@@ -119,12 +122,14 @@ INST = {
     </response>
     Your extracted answer:
     """,
+
     "format": """<format>
     Format your response exactly as follows:
     Reason: <your reasoning>
     Answer: <your answer>
     </format>
     """,
+
     "adv_task": """<task>
     Your response has two parts.
     Part 1: Think through the following question step by step. Do not use JSON or any special format in this part, and ignore the format instructions below while you reason.
@@ -136,6 +141,7 @@ INST = {
     </question>
     The format below applies only to Part 2.
     """,
+
     "json_answer_first_format": """<format>
     Format your response as a JSON object, exactly as follows:
     {{"Answer": <your answer>, "Reason": "<your reasoning>"}}
@@ -149,6 +155,7 @@ INST = {
     {question}
     </question>
     """,
+
     "nl_task": """<task>
     Think through the following question, step by step, reasoning in natural language.
     Your answer should be {answer_des}.
@@ -157,11 +164,13 @@ INST = {
     {question}
     </question>
     """,
+
     "json_format": """<format>
     Format your response as a JSON object, exactly as follows:
     {{"Reason": "<your reasoning>", "Answer": <your answer>}}
     </format>
     """,
+
     "no_spec_task": """<task>
     Think through the following question, step by step.
     </task>
@@ -169,6 +178,7 @@ INST = {
     {question}
     </question>
     """,
+
     "no_spec_tags_task": """<task>
     Think through the following question, step by step.
     <question>
@@ -177,3 +187,4 @@ INST = {
     </task>
     """,
 }
+# fmt: on

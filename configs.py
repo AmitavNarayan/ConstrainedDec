@@ -45,8 +45,9 @@ class PredConfig:
             object.__setattr__(self, "answer_des", info["answer_des"])
         ds = load_dataset(info["ds_name"], info["ds_type"], split=info["split"])
         if self.max_idx:
-            ds = ds.select(range(self.max_idx))
-            if self.max_idx < 0:
+            if self.max_idx > 0:   
+                ds = ds.select(range(self.max_idx))
+            else:   
                 ds = concatenate_datasets([ds] * (-self.max_idx))
         object.__setattr__(self, "inst", "".join(INST[msg] for msg in self.msgs))
         object.__setattr__(self, "qs", list(ds[info["q_col_name"]]))
@@ -70,8 +71,9 @@ class JudgeConfig:
             object.__setattr__(self, "answer_des", info["answer_des"])
         ds = load_dataset(info["ds_name"], info["ds_type"], split=info["split"])
         if self.max_idx:
-            ds = ds.select(range(self.max_idx))
-            if self.max_idx < 0:
+            if self.max_idx > 0:  
+                ds = ds.select(range(self.max_idx))
+            else:
                 ds = concatenate_datasets([ds] * (-self.max_idx))
         object.__setattr__(self, "inst", "".join(INST[msg] for msg in self.msgs))
         object.__setattr__(self, "examples", "\n    ".join(info["examples"]))
