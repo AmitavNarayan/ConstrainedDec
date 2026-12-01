@@ -59,7 +59,7 @@ class PredConfig:
 
 
 def save(
-    root, m, dcs, gcs, inputs, outputs, acc: list[float] = None, save_dir: str = None
+    root, m, dcs, gcs, inputs, outputs, save_dir: str = None
 ):
     path = os.path.join(root, save_dir)
     os.makedirs(path, exist_ok=True)
@@ -81,7 +81,6 @@ def save(
                 {
                     "Inputs": i,
                     "Outputs": o,
-                    "Accuracy": acc[k] if acc is not None else None,
                 },
                 f,
                 indent=INDENT,

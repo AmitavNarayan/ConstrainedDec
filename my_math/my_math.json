@@ -13,39 +13,39 @@
   },
   {
     "question": "Let $S=\\sum_{j=1}^{2025}\\binom{4050}{2025+j}\\cos(3j)$. What is the largest positive integer $n$ such that $2^n$ divides $\\lfloor S\\rfloor$?",
-    "answer": 7
+    "answer": "7"
   },
   {
     "question": "Let $f(x)=2x^2-1$. Find the smallest positive integer $N$ such that the median of the real roots of the polynomial $(f\\circ f\\circ\\cdots\\circ f)(x)-x$ (with $f$ composed $N$ times) has absolute value at most $2^{-2025}$.",
-    "answer": 1013
+    "answer": "1013"
   },
   {
     "question": "Let $c$ be a real number, and let $f(t)=(t-0.01)+(t^2-c)i$ for every real number $t$. Suppose that $m(t)$ is a (not necessarily continuous) function from $\\mathbb{R}$ to $\\mathbb{C}$ such that $m(t)^2+1+\\frac{1}{m(t)^2}=(t-1)(t+1)$ for every real number $t$. Over all such functions $f(t)$ and $m(t)$, what is the maximum possible number of distinct ordered pairs of real numbers $(a,b)$ such that $f(a)=m(b)$?",
-    "answer": 12
+    "answer": "12"
   },
   {
     "question": "Let $\\omega=e^{i\\pi/2025}=\\cos\\left(\\frac{\\pi}{2025}\\right)+i\\sin\\left(\\frac{\\pi}{2025}\\right)$. David writes the complex numbers $2,\\omega,\\omega^2,\\ldots,\\omega^{4049}$ in a line going from left to right on a blackboard. Then, each minute, if the two leftmost complex numbers on the blackboard are $z_1$ and $z_2$, David erases the two numbers and replaces them with $\\frac{1}{z_1+z_2}-\\frac{1}{\\frac{1}{z_1}+\\frac{1}{z_2}}$. After 4049 minutes, there is only one number remaining. What is the last remaining number?",
-    "answer": 3
+    "answer": "3"
   },
   {
     "question": "Let $S$ be the set of ordered triples of positive integers $(x,y,z)$ such that $y(x+y+z)=zx$ and $x^2+y^2+z^2+xy+yz+zx=2\\cdot\\frac{(x+y)(y+z)(z+x)}{x+y+z}+145$. Find the sum of $100x+10y+z$ over all $(x,y,z)\\in S$.",
-    "answer": 3049
+    "answer": "3049"
   },
   {
     "question": "A string of 0s, 1s, and 2s is called nice if it doesn't contain \"01\" or \"12\", doesn't begin with a \"2\", and doesn't end with a \"0\". For example, there are 5 nice strings of length 3, namely \"002\", \"021\", \"022\", \"102\", and \"111\". Find the number of nice strings of length 7.",
-    "answer": 151
+    "answer": "151"
   },
   {
     "question": "A stone is placed on a square of a $5\\times5$ grid. Alice and Bob take turns moving the stone to an orthogonally adjacent square (i.e. up/down/left/right). Alice moves first. Once a square has been visited, it cannot be visited again (and they cannot visit the starting square again). A player loses if they cannot make a legal move. For how many starting squares does Alice have a winning strategy?",
-    "answer": 12
+    "answer": "12"
   },
   {
     "question": "Zongshu is selling socks in packs of 2025. Each sock in each pack is equally likely to be red, green, or yellow. You buy (a positive number of) packs of socks until you can split all of the socks into pairs of the same color. Find the expected number of packs you buy.",
-    "answer": 8
+    "answer": "8"
   },
   {
     "question": "Alice wants to send Bob the integer 120, represented as a binary string of length 7. However, her computer is being bombarded by cosmic rays, which can flip 00 to 11 and vice versa an arbitrary amount of times! Bob receives a possibly altered binary string, and writes down the integer in decimal. Find the sum of the possible numbers Bob could have written down (including 120 itself).",
-    "answer": 2115
+    "answer": "2115"
   },
   {
     "question": "Charles challenges David to a game of Fraction Fixer. In this game, David first picks two positive integers $m\\le n$ that sum to 2025. Next, Charles picks integers $a$ and $b$ at random, so that $0\\le a<m$ and $0\\le b<n$, and computes $\\frac{a}{m}+\\frac{b}{n}$. If the sum is at least 1, David wins. Otherwise, Charles wins. If David chooses $m$ and $n$ optimally, what is the probability that David wins?",
@@ -57,11 +57,11 @@
   },
   {
     "question": "Consider a right triangular prism with bases $\\triangle ABC$ and $\\triangle A'B'C'$, where $\\triangle ABC\\cong\\triangle A'B'C'$ and $AC=10$. Point $M$ lies on $AB$ such that $AM=5$ and $MB=4$. Let $N$ lie on $A'C'$ such that $BN$ is parallel to the plane of $\\triangle A'CM$. Find $A'N$.",
-    "answer": 8
+    "answer": "8"
   },
   {
     "question": "Let $ABCD$ be an isosceles trapezoid with $AB\\parallel CD$, $AB=20$, and $CD=22$. Let $M$ and $N$ be the midpoints of sides $AD$ and $BC$, respectively. Ray $NM$ meets the circumcircle of $ABCD$ at $K$. If the lengths of $KM$ and $AM$ are positive integers, find the sum of all possible values of $KM$.",
-    "answer": 138
+    "answer": "138"
   },
   {
     "question": "Let $ABC$ be a triangle with $\\angle BAC=45^\\circ$, $AB=2\\sqrt{2}$ and $AC=3$. Let $X$ be the reflection of $B$ over $AC$ and let $Y$ be the reflection of $C$ over $AB$. Lines $XY$ and $BC$ intersect at $S$. Let $H$ be the orthocenter of $\\triangle ABC$ and let $O$ be the circumcenter of $\\triangle XHY$. Find $SO$.",
@@ -85,43 +85,43 @@
   },
   {
     "question": "Find the sum of all positive integers $n<2025$ such that $\\gcd(n^2+1,2n+1)>1$.",
-    "answer": 409860
+    "answer": "409860"
   },
   {
     "question": "How many composite odd integers $N\\le10^4$ are there such that $\\varphi(N)$ is not a multiple of 4? ($\\varphi(N)$ is the number of integers $k$ with $1\\le k\\le N$ such that $\\gcd(k,N)=1$.)",
-    "answer": 23
+    "answer": "23"
   },
   {
     "question": "Compute the sum of all primes $p<50$ such that there exist linear multinomials $P$ and $Q$ with integer coefficients such that $x^2-2xy-y^2\\equiv P(x,y)\\cdot Q(x,y)\\pmod p$. A linear multinomial is an expression of the form $ax+by+c$.",
-    "answer": 168
+    "answer": "168"
   },
   {
     "question": "For $p$ prime and $k\\ge1$, let $S_k^{(p)}$ denote the number of positive integers $x<p^k$ where $x^2\\equiv1\\pmod{p^k}$. Find $\\sum_{k=1}^{4}\\sum_{\\substack{p<25\\\\ p\\text{ prime}}}S_k^{(p)}$.",
-    "answer": 113
+    "answer": "113"
   },
   {
     "question": "Find the sum of the smallest five positive integers $x$ such that there exists a positive integer $y$ satisfying $x^{x+y}=y^{y-x}$.",
-    "answer": 380
+    "answer": "380"
   },
   {
     "question": "Suppose that complex numbers $t_j$ for $0\\le j\\le2025$ satisfy $\\prod_{\\substack{0\\le a<2025\\\\ \\gcd(a,2025)=1}}(x-e^{2\\pi ia/2025})=\\sum_{j=0}^{2025}t_jx^j$. Find the sum of all $j$ such that $t_j\\ne0$.",
-    "answer": 3780
+    "answer": "3780"
   },
   {
     "question": "For a positive integer $n$, let $\\operatorname{rad}(n)$ denote the product of the unique prime divisors of $n$, where $\\operatorname{rad}(1)=1$. For example, $\\operatorname{rad}(12)=2\\cdot3=6$. Find the sum of all integers $n$ satisfying $\\sum_{d\\mid n}\\operatorname{rad}(d)=n$. (The sum is over all positive integer divisors $d$ of $n$.)",
-    "answer": 57
+    "answer": "57"
   },
   {
     "question": "Find the number of integer solutions $(x,y)$, where $0\\le x,y\\le46$ and $y\\ne0$, to the equation $y^2\\equiv(x^2-4x+1)(x^3-6x^2+16)\\pmod{47}$.",
-    "answer": 42
+    "answer": "42"
   },
   {
     "question": "Find the sum of all primes $p$ such that $p$ divides $2^p+4^p+\\cdots+510^p$.",
-    "answer": 27
+    "answer": "27"
   },
   {
     "question": "A regular octahedron is a polyhedron with 6 vertices, 12 edges, and 8 triangular faces, where each vertex connects to exactly 4 others and there are 3 pairs of opposite vertices. Each vertex is assigned one of 8 colors. Adjacent vertices (connected by an edge) must have different colors, and opposite vertices must have the same color. Additionally, for each triangular face, the three vertices must use at least 3 different colors. Two colorings are considered the same if one can be obtained from the other by rotating the octahedron in 3D space. How many ways can the octahedron be colored?",
-    "answer": 336
+    "answer": "336"
   },
   {
     "question": "Suppose $x=\\sqrt{2-\\sqrt{2+\\sqrt{2-x}}}$. Find $x$.",
@@ -129,15 +129,15 @@
   },
   {
     "question": "There exist positive integers $a,b,c$ such that $a^3+b^3+c^3=3438$. What is $a+b+c$?",
-    "answer": 30
+    "answer": "30"
   },
   {
     "question": "Zappy Zack wants to place rectangular chargers on a $6\\times5$ power grid. He has $(1\\times3)$ chargers and $(1\\times1)$ chargers. The top leftmost outlet doesn't work, so he cannot plug any chargers into it. Furthermore, any $(1\\times1)$ charger must be adjacent to a $(1\\times3)$ charger (diagonals do not count). He also cannot rotate any chargers. Zack places chargers into the slots such that he maximizes the total number of chargers he places down. How many ways could he have done this?",
-    "answer": 3
+    "answer": "3"
   },
   {
     "question": "Let $\\triangle ABC$ be a triangle with $AB=14$, $AC=19$, incenter $I$, and incircle tangent to side $BC$ at $D$. Let $H'$ be the orthocenter of triangle $\\triangle BIC$. Given that $\\frac{DH'}{DI}=10$, find the length of $BC$.",
-    "answer": 27
+    "answer": "27"
   },
   {
     "question": "For each positive integer $n$, let $\\zeta_{n0},\\zeta_{n1},\\ldots,\\zeta_{n(n-1)}$ denote the $n$ distinct complex solutions to $z^n=1$. Compute $\\lim_{n\\to\\infty}\\max_{T\\subseteq\\{0,1,\\ldots,n-1\\}}\\left|\\frac{1}{n}\\sum_{i\\in T}\\zeta_{ni}\\right|$.",
@@ -145,7 +145,7 @@
   },
   {
     "question": "Compute the number of ordered pairs $(a,b)$ of positive integers satisfying $ab\\le100$ and $\\gcd(a,b)+\\operatorname{lcm}(a,b)=a+b$.",
-    "answer": 296
+    "answer": "296"
   },
   {
     "question": "For all $(a,b)\\in\\mathbb{Z}^2$ (excluding the origin), Biao draws the perpendicular bisector of the line segment from $(0,0)$ to $(a,b)$. An ant starts at $(0,0)$ and walks around on $\\mathbb{R}^2$. Let $S_n$ be the set of points that the ant can reach by crossing up to $n$ of Biao's perpendicular bisectors. Thus $S_0$ is the square whose vertices are $(\\pm\\frac12,\\pm\\frac12)$ and $S_1$ is the square whose vertices are $(0,1),(1,0),(0,-1),(-1,0)$. Find the perimeter of $S_3$.",
@@ -153,7 +153,7 @@
   },
   {
     "question": "How many ways can the integers from 0 to 6 be arranged in a cycle such that the difference from one integer to the next is a power of 2 when taken $\\pmod 7$?",
-    "answer": 24
+    "answer": "24"
   },
   {
     "question": "Let $A$ be a quadrilateral on a sphere, whose sides are all sections of great circles. All the sides of $A$ are congruent, and all the corners of $A$ are $120^\\circ$. Find the proportion of the sphere's surface area enclosed by the quadrilateral.",
@@ -161,7 +161,7 @@
   },
   {
     "question": "In a game, each of 6 players get a card on which is printed a nonempty subset of $\\{1,2,3,4,5\\}$. Each round, an integer from 1 through 5 is selected at random, and any player who has this number on their card circles it. The player who first circles all numbers on their card wins. It is known that every player has a nonzero chance of winning, and there is no possibility of a tie. It is also known that three of the cards are $\\{1,2,3\\}$, $\\{2,3,4\\}$, and $\\{3,4,5\\}$. If each player multiplies the numbers on their card together, what is the sum of these 6 products?",
-    "answer": 119
+    "answer": "119"
   },
   {
     "question": "Consider the equations $x+y+z=A$, $x^2+y^2+z^2=B$, $x^3+y^3+z^3=C$. An ordered triple $(A,B,C)\\in\\mathbb{R}^3$ is called \"nice\" if the corresponding system above has exactly three real solutions for $x$. For fixed $(A,B)\\in\\mathbb{R}^2$, the set of real $C$ such that the system is \"nice\" is a finite union of finite intervals; denote the sum of their lengths as $\\ell(A,B)$. Find $\\sum_{A=3}^{5}\\sum_{B=3}^{5}\\ell(A,B)$.",
@@ -169,19 +169,19 @@
   },
   {
     "question": "A 24-cell is a region that can be formed by the following procedure: taking convex hull of 8 vertices formed by permuting integer coordinates $(\\pm1,0,0,0)$ and 16 vertices at all half-integer coordinates $(\\pm1/2,\\pm1/2,\\pm1/2,\\pm1/2)$. If we rotate and scale the 24-cell so that each coordinate has absolute value at most 1 in such a way that the 24-cell has greatest hypervolume, how many vertices $(x,y,z,w)$ of the 24-cell satisfy $x=1$?",
-    "answer": 6
+    "answer": "6"
   },
   {
     "question": "Let $x$ be the unique real number which satisfies $x=\\frac{\\sqrt{2}}{\\sqrt{\\sqrt{x+1}+\\sqrt{x}}-\\sqrt{\\sqrt{x}+\\sqrt{x-1}}}$. Find $\\lfloor x\\rfloor$.",
-    "answer": 255
+    "answer": "255"
   },
   {
     "question": "There exist real numbers $m$ and $n$, as well as a quadratic polynomial $f$, such that for all real $y$, we have $f(x)=m(y+n)^2$ if and only if $5x^2+3y^2+4x+12y=0$. Compute $n$.",
-    "answer": 2
+    "answer": "2"
   },
   {
     "question": "Max writes an integer on the board. Then every minute, if the number $k$ on the board is even, he replaces it with $\\frac{k}{2}$; otherwise, he replaces it with $\\frac{3k+1}{2}$. If Max writes down the number 1 after at most 5 minutes, how many different integers could he have started with?",
-    "answer": 9
+    "answer": "9"
   },
   {
     "question": "Six men, including Kenny, and six women, are randomly seated at a circular table. Given that Kenny is sitting next to two women, find the expected number of adjacent pairs of one man and one woman at the table.",
@@ -197,151 +197,151 @@
   },
   {
     "question": "A rectangle with integer side lengths has area 2025. Find the sum of the possible perimeters of the rectangle.",
-    "answer": 7592
+    "answer": "7592"
   },
   {
     "question": "For a prime $p$, let $\\nu_p(n)$ denote the largest nonnegative integer $k$ such that $p^k$ divides $n$. For example, $\\nu_3(9)=2$, $\\nu_2(12)=2$, and $\\nu_5(12)=0$. Find the number of odd primes $p$ less than 100 such that $\\nu_p(2^p-1)=\\nu_p(2^{2p}-1)-\\nu_p(2)$.",
-    "answer": 23
+    "answer": "23"
   },
   {
     "question": "Patrick started walking at a constant speed along a straight road from his school to the park. One hour after Patrick left, Tanya started running at a constant speed of $2$ miles per hour faster than Patrick walked, following the same straight road from the school to the park. One hour after Tanya left, José started bicycling at a constant speed of $7$ miles per hour faster than Tanya ran, following the same straight road from the school to the park. All three people arrived at the park at the same time. The distance from the school to the park is $\\frac{m}{n}$ miles, where $m$ and $n$ are relatively prime positive integers. Find $m+n$.",
-    "answer": 277
+    "answer": "277"
   },
   {
     "question": "Find the number of positive integer palindromes written in base $10$, with no zero digits, and whose digits add up to $13$. For example, $42124$ has these properties. Recall that a palindrome is a number whose representation reads the same from left to right as from right to left.",
-    "answer": 62
+    "answer": "62"
   },
   {
     "question": "A hemisphere with radius $200$ sits on top of a horizontal circular disk with radius $200$, and the hemisphere and disk have the same center. Let $\\mathcal{T}$ be the region of points $P$ in the disk such that a sphere of radius $42$ can be placed on top of the disk at $P$ and lie completely inside the hemisphere. The area of $\\mathcal{T}$ divided by the area of the disk is $\\frac{p}{q}$, where $p$ and $q$ are relatively prime positive integers. Find $p+q$.",
-    "answer": 79
+    "answer": "79"
   },
   {
     "question": "Find the number of integers less than or equal to $100$ that are equal to $a+b+ab$ for some choice of distinct positive integers $a$ and $b$.",
-    "answer": 70
+    "answer": "70"
   },
   {
     "question": "A plane contains points $A$ and $B$ with $AB=1$. Point $A$ is rotated in the plane counterclockwise through an acute angle $\\theta$ around point $B$ to point $A'$. Then $B$ is rotated in the plane clockwise through angle $\\theta$ around point $A'$ to point $B'$. Suppose $AB'=\\frac{4}{3}$. The value of $\\cos\\theta$ can be written as $\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m+n$.",
-    "answer": 65
+    "answer": "65"
   },
   {
     "question": "The product of all positive real numbers $x$ satisfying the equation\\[\\sqrt[20]{x^{\\log_{2026}x}}=26x\\]is an integer $P$. Find the number of positive integer divisors of $P$.",
-    "answer": 441
+    "answer": "441"
   },
   {
     "question": "Find the number of functions $\\pi$ mapping the set $A=\\{1,2,3,4,5,6\\}$ onto $A$ such that for every $a\\in A$,\\[\\pi(\\pi(\\pi(\\pi(\\pi(\\pi(a))))))=a.\\]",
-    "answer": 396
+    "answer": "396"
   },
   {
     "question": "Let $N$ be the number of positive integer divisors of $17017^{17}$ that leave a remainder of $5$ upon division by $12$. Find the remainder when $N$ is divided by $1000$.",
-    "answer": 244
+    "answer": "244"
   },
   {
     "question": "Joanne has a blank fair six-sided die and six stickers each displaying a different integer from $1$ to $6$. Joanne rolls the die and then places the sticker labeled $1$ on the top face of the die. She then rolls the die again, places the sticker labeled $2$ on the top face, and continues this process to place the rest of the stickers in order. If the die ever lands with a sticker already on its top face, the new sticker is placed to cover the old sticker. Let $p$ be the conditional probability that at the end of the process exactly one face has been left blank, given that all the even-numbered stickers are visible on faces of the die. Then $p$ can be written as $\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m+n$.",
-    "answer": 29
+    "answer": "29"
   },
   {
     "question": "Let $\\triangle ABC$ have side lengths $AB=13$, $BC=14$, and $CA=15$. Triangle $\\triangle A'B'C'$ is obtained by rotating $\\triangle ABC$ about its circumcenter so that $\\overline{A'C'}$ is perpendicular to $\\overline{BC}$, with $A'$ and $B$ not on the same side of line $B'C'$. Find the integer closest to the area of hexagon $AA'CC'BB'$.",
-    "answer": 156
+    "answer": "156"
   },
   {
     "question": "The integers from $1$ to $64$ are placed in some order into an $8\\times 8$ grid of cells with one number in each cell. Let $a_{i,j}$ be the number placed in the cell in row $i$ and column $j$, and let $M$ be the sum of the absolute differences between adjacent cells. That is,\\[M=\\sum^{8}_{i=1}\\sum^{7}_{j=1}\\left(|a_{i,j+1}-a_{i,j}|+|a_{j+1,i}-a_{j,i}|\\right).\\]Find the remainder when the maximum possible value of $M$ is divided by $1000$.",
-    "answer": 896
+    "answer": "896"
   },
   {
     "question": "Triangle $\\triangle ABC$ lies in plane $\\mathcal{P}$ with $AB=6$, $AC=4$, and $\\angle BAC=90^{\\circ}$. Let $D$ be the reflection across $\\overline{BC}$ of the centroid of $\\triangle ABC$. Four spheres, all on the same side of $\\mathcal{P}$, have radii $1$, $2$, $3$, and $r$ and are tangent to $\\mathcal{P}$ at points $A$, $B$, $C$, and $D$, respectively. The four spheres are also each tangent to a second plane $\\mathcal{T}$ and are all on the same side of $\\mathcal{T}$. The value of $r$ can be written as $\\frac{m}{n}$, where $m$ and $n$ are relatively prime positive integers. Find $m+n$.",
-    "answer": 161
+    "answer": "161"
   },
   {
     "question": "For each nonnegative integer $r$ less than $502$, define\\[S_r=\\sum_{m\\geq 0}\\binom{10,000}{502m+r},\\]where $\\binom{10,000}{n}$ is defined to be $0$ when $n>10,000$. That is, $S_r$ is the sum of all the binomial coefficients of the form $\\binom{10,000}{k}$ for which $0\\leq k\\leq 10,000$ and $k-r$ is a multiple of $502$. Find the number of integers in the list $S_0,S_1,S_2,\\dots,S_{501}$ that are multiples of the prime number $503$.",
-    "answer": 39
+    "answer": "39"
   },
   {
     "question": "In an equiangular pentagon, the sum of the squares of the side lengths equals $308$, and the sum of the squares of the diagonal lengths equals $800$. The square of the perimeter of the pentagon can be expressed as $m\\sqrt{n}$, where $m$ and $n$ are positive integers and $n$ is not divisible by the square of any prime. Find $m+n$.",
-    "answer": 681
+    "answer": "681"
   },
   {
     "question": "Find the sum of the $10$th terms of all arithmetic sequences of integers that have first term equal to $4$ and include both $24$ and $34$ as terms.",
-    "answer": 178
+    "answer": "178"
   },
   {
     "question": "Let $ABCDE$ be a nonconvex pentagon with internal angles $\\angle A = \\angle E = 90^\\circ$ and $\\angle B = \\angle D = 45^\\circ.$ Suppose that $DE < AB, AE = 20, BC = 14\\sqrt2,$ and points $B,C,$ and $D$ lie on the same side of line $AE.$ Suppose further that $AB$ is an integer with $AB < 2026$ and the area of pentagon $ABCDE$ is an integer multiple of $16.$ Find the number of possible values of $AB.$",
-    "answer": 503
+    "answer": "503"
   },
   {
     "question": "For each positive integer $n$ let $f(n)$ be the value of the base-ten numeral $n$ viewed in base $b$, where $b$ is the least integer greater than the greatest digit in $n$. For example, if $n=72$, then $b=8$, and $72$ as a numeral in base $8$ equals $7\\cdot 8+2=58$; therefore $f(72)=58$. Find the number of positive integers $n$ less than $1000$ such that $f(n)=n$.",
-    "answer": 279
+    "answer": "279"
   },
   {
     "question": "An urn contains $n$ marbles. Each marble is either red or blue, and there are at least $7$ marbles of each color. When $7$ marbles are drawn randomly from the urn without replacement, the probability that exactly $4$ of them are red equals the probability that exactly $5$ of them are red. Find the sum of the five least values of $n$ for which this is possible.",
-    "answer": 190
+    "answer": "190"
   },
   {
     "question": "Find the sum of all real numbers $r$ such that there is at least one point where the circle with radius $r$ centered at $(4, 39)$ is tangent to the parabola with equation $2y = x^2 - 8x + 12.$",
-    "answer": 50
+    "answer": "50"
   },
   {
     "question": "A standard fair six-sided die is rolled repeatedly. Each time the die reads 1 or 2, Alice gets a coin; each time it reads 3 or 4, Bob gets a coin; and each time it reads 5 or 6, Carol gets a coin. The probability that Alice and Bob each receive at least two coins before Carol receives any coins can be written as $\\tfrac mn,$ where $m$ and $n$ are relatively prime positive integers. Find $100m+n.$",
-    "answer": 754
+    "answer": "754"
   },
   {
     "question": "Isosceles triangle ${}\\triangle ABC$ has $AB = BC.$ Let $I$ be the incenter of ${}\\triangle ABC.$ The perimeters of ${}\\triangle ABC$ and ${}\\triangle AIC$ are in the ratio $125:6,$ and all the sides of both triangles have integer lengths. Find the minimum possible value of $AB.$",
-    "answer": 245
+    "answer": "245"
   },
   {
     "question": "Let $S$ denote the value of the infinite sum\\[\\frac 19 + \\frac 1{99} + \\frac 1{999} + \\frac 1{9999}  + \\cdots\\]Find the remainder when the greatest integer less than or equal to $10^{100} S$ is divided by $1000.$",
-    "answer": 669
+    "answer": "669"
   },
   {
     "question": "Let $\\triangle ABC{}$ be a triangle with $D$ on $\\overline{BC}$ such that $\\overline{AD}{}$ bisects $\\angle BAC.$ Let $\\omega{}$ be the circle that passes through $A$ and is tangent to segment $\\overline{BC}{}$ at $D.$ Let $E \\neq A$ and $F \\neq A$ be the intersections of $\\omega{}$ with segments $\\overline{AB}{}$ and $\\overline{AC},$ respectively. Suppose that $AB = 200, AC = 225,$ and all of $AE, AF, BD,$ and $CD{}$ are positive integers. Find the greatest possible value of $BC.$",
-    "answer": 340
+    "answer": "340"
   },
   {
     "question": "Find the greatest integer $n$ such that the cubic polynomial\\[x^{3} -\\frac{n}{6}x^{2} + (n - 11)x - 400\\]has roots $\\alpha^{2}$, $\\beta^{2}$, and $\\gamma^{2}$, where $\\alpha$, $\\beta$, and $\\gamma$ are complex numbers, and there are exactly seven different possible values for $\\alpha + \\beta + \\gamma$.",
-    "answer": 132
+    "answer": "132"
   },
   {
     "question": "Consider a tetrahedron with two isosceles triangle faces with side lengths $5\\sqrt{10}, \\,5\\sqrt{10},$ and $10$ and two isosceles triangle faces with side lengths $5\\sqrt{10},\\, 5\\sqrt{10},$ and $18.$ The four vertices of the tetrahedron lie on a sphere with center $S,$ and the four faces of the tetrahedron are tangent to a sphere with center $R.$ The distance $RS$ can be written as $\\tfrac mn,$ where $m$ and $n$ are relatively prime positive integers. Find ${}m + n.$",
-    "answer": 223
+    "answer": "223"
   },
   {
     "question": "Call finite sets of integers $S$ and $T$ cousins if\n$S$ and $T$ have the same number of elements,\n$S$ and $T$ are disjoint, and\nthe elements of $S$ can be paired with the elements of $T$ so that the elements in each pair differ by exactly $1$.\nFor example, $\\{1,2,5\\}$ and $\\{0,3,4\\}$ are cousins. Suppose that the set $S$ has exactly $4040$ cousins. Find the least number of elements the set $S$ can have.",
-    "answer": 107
+    "answer": "107"
   },
   {
     "question": "For integers $a$ and $b,$ let $a \\circ b = a - b$ if $a$ is odd and $b$ is even, and $a+b$ otherwise. Find the number of sequences $a_1, a_2, a_3, \\ldots, a_n$ of positive integers such that\\[a_1 + a_2 + a_3 + \\cdots + a_n = 12 \\quad \\text{and} \\quad a_1 \\circ a_2 \\circ a_3 \\circ \\cdots \\circ a_n = 0\\]where the operations are performed from left to right; that is, $a_1 \\circ a_2 \\circ a_3$ means $(a_1 \\circ a_2) \\circ a_3.$",
-    "answer": 157
+    "answer": "157"
   },
   {
     "question": "Find the number of ordered 7-tuples $(a_1, a_2, a_3, \\ldots, a_7)$ having the following properties:\n$a_k \\in \\{1,2,3\\}$ for all $k.$\n$a_1+a_2+a_3+a_4+a_5+a_6+a_7$ is a multiple of $3.$\n$a_1a_2 a_4 + a_2a_3a_5 + a_3a_4 a_6 + a_4 a_5 a_7 + a_5 a_6 a_1 + a_6 a_7 a_2 + a_7 a_1 a_3$ is a multiple of $3.$",
-    "answer": 393
+    "answer": "393"
   },
   {
     "question": "Let $ABCD$ be a rectangle. Let $X$ and $Y$ be points on segments $\\overline{BC}$ and $\\overline{AD}$, respectively, such that $\\angle AXY=\\angle XYC=90^\\circ$. Given that $AX:XY:YC=1:2:1$ and $AB=1$, compute $BC$.",
-    "answer": 3
+    "answer": "3"
   },
   {
     "question": "Suppose $n$ integers are placed in a circle such that each of the following conditions is satisfied:\n- at least one of the integers is $0$;\n- each pair of adjacent integers differs by exactly $1$; and\n- the sum of the integers is exactly $24$.\nCompute the smallest value of $n$ for which this is possible.",
-    "answer": 12
+    "answer": "12"
   },
   {
     "question": "Given that $a$, $b$, and $c$ are integers with $c\\le 2025$ such that $|x^2+ax+b|=c$ has exactly $3$ distinct integer solutions for $x$, compute the number of possible values of $c$.",
-    "answer": 31
+    "answer": "31"
   },
   {
     "question": "Let $A$, $B$, $C$, and $D$ be points on a line in that order. There exists a point $E$ such that $\\angle AED=120^\\circ$ and triangle $BEC$ is equilateral. Given that $BC=10$ and $AD=39$, compute $|AB-CD|$.",
-    "answer": 21
+    "answer": "21"
   },
   {
     "question": "Kelvin the frog is at the point $(0,0,0)$ and wishes to reach the point $(3,3,3)$. In a single move, he can either increase any single coordinate by $1$, or he can decrease his $z$-coordinate by $1$. Given that he cannot visit any point twice, and that at all times his coordinates must all stay between $0$ and $3$ (inclusive), compute the number of distinct paths Kelvin can take to reach $(3,3,3)$.",
-    "answer": 81920
+    "answer": "81920"
   },
   {
     "question": "A positive integer $n$ is imbalanced if strictly more than $99$ percent of the positive divisors of $n$ are strictly less than $1$ percent of $n$. Given that $M$ is an imbalanced multiple of $2000$, compute the minimum possible number of positive divisors of $M$.",
-    "answer": 1305
+    "answer": "1305"
   },
   {
     "question": "Let $\\Gamma_1$ and $\\Gamma_2$ be two circles that intersect at two points $P$ and $Q$. Let $\\ell_1$ and $\\ell_2$ be the common external tangents of $\\Gamma_1$ and $\\Gamma_2$. Let $\\Gamma_1$ touch $\\ell_1$ and $\\ell_2$ at $U_1$ and $U_2$, respectively, and let $\\Gamma_2$ touch $\\ell_1$ and $\\ell_2$ at $V_1$ and $V_2$, respectively. Given that $PQ=10$ and the distances from $P$ to $\\ell_1$ and $\\ell_2$ are $3$ and $12$, respectively, compute the area of the quadrilateral $U_1U_2V_2V_1$.",
-    "answer": 200
+    "answer": "200"
   },
   {
     "question": "Let $a$, $b$, and $c$ be pairwise distinct nonzero complex numbers such that\n\\[(10a+b)(10a+c)=a+\\tfrac{1}{a},\\quad (10b+a)(10b+c)=b+\\tfrac{1}{b},\\quad (10c+a)(10c+b)=c+\\tfrac{1}{c}.\\]\nCompute $abc$.",
@@ -349,27 +349,27 @@
   },
   {
     "question": "Jacob and Bojac each start in a cell of the same $8\\times 8$ grid (possibly different cells). They listen to the same sequence of cardinal directions (North, South, East, and West). When a direction is called out, Jacob always walks one cell in that direction, while Bojac always walks one cell in the direction $90^\\circ$ counterclockwise of the called direction. If either person cannot make their move without leaving the grid, that person stays still instead. Over all possible starting positions and sequences of instructions, compute the maximum possible number of distinct ordered pairs (Jacob's position, Bojac's position) that they could have reached.",
-    "answer": 372
+    "answer": "372"
   },
   {
     "question": "Mark has two one-liter flasks: flask $A$ and flask $B$. Initially, flask $A$ is fully filled with liquid mercury, and flask $B$ is partially filled with liquid gallium. Mark pours the contents of flask $A$ into flask $B$ until flask $B$ is full. Then, he mixes the contents of flask $B$ and pours it back into flask $A$ until flask $A$ is full again. Given that the mixture in flask $B$ is now $30\\%$ mercury, and the mixture in flask $A$ is $x\\%$ mercury, compute $x$.",
-    "answer": 79
+    "answer": "79"
   },
   {
     "question": "Uranus has $29$ known moons. Each moon is blue, icy, or large, though some moons may have several of these characteristics. There are $10$ moons which are blue but not icy, $8$ moons which are icy but not large, and $6$ moons which are large but not blue. Compute the number of moons which are simultaneously blue, icy, and large.",
-    "answer": 5
+    "answer": "5"
   },
   {
     "question": "Let $VENUS$ be a convex pentagon with area $84$. Given that $NV$ is parallel to $SU$, $SE$ is parallel to $UN$, and triangle $SUN$ has area $24$, compute the maximum possible area of triangle $EUV$.",
-    "answer": 36
+    "answer": "36"
   },
   {
     "question": "Compute the unique $5$-digit integer $\\underline{EARTH}$ for which the following addition holds:\n\\[\\begin{array}{cccccc} & H & A & T & E & R\\\\ + & H & E & A & R & T\\\\ \\hline & E & A & R & T & H\\end{array}\\]\nThe digits $E$, $A$, $R$, $T$, and $H$ are not necessarily distinct, but the leading digits $E$ and $H$ must be nonzero.",
-    "answer": 99774
+    "answer": "99774"
   },
   {
     "question": "Compute the number of ways to erase $26$ letters from the string\n\\[\\text{SUNSUNSUNSUNSUNSUNSUNSUNSUNSUN}\\]\nsuch that the remaining $4$ letters spell SUNS in order.",
-    "answer": 495
+    "answer": "495"
   },
   {
     "question": "Regular hexagon $SATURN$ (with vertices in counterclockwise order) has side length $2$. Point $O$ is the reflection of $T$ over $S$. Hexagon $SATURN$ is rotated $45^\\circ$ counterclockwise around $O$. Compute the area its interior traces out during this rotation.",
@@ -377,7 +377,7 @@
   },
   {
     "question": "Io, Europa, and Ganymede are three of Jupiter's moons. In one Jupiter month, they complete exactly $I$, $E$, and $G$ orbits around Jupiter, respectively, for some positive integers $I$, $E$, and $G$. Each moon appears as a full moon precisely at the start of each of its orbits. Suppose that in every Jupiter month, there are\n- exactly $54$ moments of time with at least one full moon,\n- exactly $11$ moments of time with at least two full moons, and\n- at least $1$ moment of time with all three full moons.\nCompute $I\\cdot E\\cdot G$.",
-    "answer": 7350
+    "answer": "7350"
   },
   {
     "question": "Let $MARS$ be a trapezoid with $\\overline{MA}$ parallel to $\\overline{RS}$ and side lengths $MA=11$, $AR=17$, $RS=22$, and $SM=16$. Point $X$ lies on side $\\overline{MA}$ such that the common chord of the circumcircles of triangles $MXS$ and $AXR$ bisects segment $\\overline{RS}$. Compute $MX$.",
@@ -393,11 +393,11 @@
   },
   {
     "question": "Compute the number of ways to divide an $8\\times 8$ square into $3$ rectangles, each with (positive) integer side lengths.",
-    "answer": 238
+    "answer": "238"
   },
   {
     "question": "Mark writes the squares of several distinct positive integers (in base $10$) on a blackboard. Given that each nonzero digit appears exactly once on the blackboard, compute the smallest possible sum of the numbers on the blackboard.",
-    "answer": 855
+    "answer": "855"
   },
   {
     "question": "Let $ABCD$ and $CEFG$ be squares such that $C$ lies on segment $\\overline{DG}$ and $E$ lies on segment $\\overline{BC}$. Let $O$ be the circumcenter of triangle $AEG$. Given that $A$, $D$, and $O$ are collinear and $AB=1$, compute $FG$.",
@@ -405,11 +405,11 @@
   },
   {
     "question": "For positive integers $n$ and $k$ with $k>1$, let $s_k(n)$ denote the sum of the digits of $n$ when written in base $k$. (For instance, $s_3(2025)=5$ because $2025=2210000_3$.) A positive integer $n$ is a digiroot if $s_2(n)=\\sqrt{s_4(n)}$. Compute the sum of all digiroots less than $1000$.",
-    "answer": 3069
+    "answer": "3069"
   },
   {
     "question": "Kelvin the frog is in the bottom-left cell of a $6\\times 6$ grid, and he wants to reach the top-right cell. He can take steps either up one cell or right one cell. However, there is a raccoon in one of the $36$ cells uniformly at random, and Kelvin's path must avoid this raccoon. Compute the expected number of distinct paths Kelvin can take to reach the top-right cell.\n(If the raccoon is in either the bottom-left or top-right cell, then there are $0$ such paths.)",
-    "answer": 175
+    "answer": "175"
   },
   {
     "question": "Let $P$ be a point inside triangle $ABC$ such that $BP=PC$ and $\\angle ABP+\\angle ACP=90^\\circ$. Given that $AB=12$, $AC=16$, and $AP=11$, compute the area of the concave quadrilateral $ABPC$.",
@@ -417,7 +417,7 @@
   },
   {
     "question": "Let $S$ be the set of all positive integers less than $143$ that are relatively prime to $143$. Compute the number of ordered triples $(a,b,c)$ of elements of $S$ such that $a+b=c$.",
-    "answer": 5940
+    "answer": "5940"
   },
   {
     "question": "Let $a$, $b$, and $c$ be positive real numbers such that\n\\[\\sqrt{a}+\\sqrt{b}+\\sqrt{c}=7,\\]\n\\[\\sqrt{a+1}+\\sqrt{b+1}+\\sqrt{c+1}=8,\\]\n\\[(\\sqrt{a+1}+\\sqrt{a})(\\sqrt{b+1}+\\sqrt{b})(\\sqrt{c+1}+\\sqrt{c})=60.\\]\nCompute $a+b+c$.",
@@ -429,27 +429,27 @@
   },
   {
     "question": "Compute the remainder when $1000!$ is divided by $1001$.",
-    "answer": 0
+    "answer": "0"
   },
   {
     "question": "Sebastian fills the four squares in $\\square^{\\square^{\\square^{\\square}}}$ with the numbers $2$, $0$, $2$, and $5$, in some order. Compute the sum of all distinct possible values of the resulting expression.\n(Here, $a^{b^{c^d}}$ is evaluated as $a^{(b^{(c^d)})}$. For instance, $2^{2^{2^2}}=2^{2^4}=2^{16}=65536$.)",
-    "answer": 69
+    "answer": "69"
   },
   {
     "question": "Square $ABCD$ has side length $45$. Points $W$, $X$, $Y$, and $Z$ lie on sides $\\overline{AB}$, $\\overline{BC}$, $\\overline{CD}$, and $\\overline{DA}$, respectively, such that $AW=CY=20$ and $BX=DZ=25$. Compute the area of quadrilateral $WXYZ$.",
-    "answer": 1000
+    "answer": "1000"
   },
   {
     "question": "A mercury thermometer reads the temperature using three temperature scales: $^\\circ C$ (Celsius), $^\\circ F$ (Fahrenheit), and $^\\circ S$ (Saengrungkongka). The conversions are as follows:\n- A temperature of $x^\\circ C$ corresponds to $(\\frac{9}{5}x+32)^\\circ F$.\n- A temperature of $x^\\circ S$ corresponds to $(\\frac{9}{5}x+32)^\\circ C$.\nGiven that the current temperature readings on all three scales are odd positive integers, compute the minimum possible value of the current temperature in degrees Celsius.",
-    "answer": 95
+    "answer": "95"
   },
   {
     "question": "A circle of radius strictly less than $2$ is drawn in the plane. Compute the maximum possible number of lattice points that can lie on its circumference. (A lattice point is a point with integer coordinates.)",
-    "answer": 8
+    "answer": "8"
   },
   {
     "question": "Compute the number of ways to color each cell of an $8\\times 8$ grid either red, green, or blue such that every $1\\times 3$ and $3\\times 1$ rectangle with edges on the grid lines contains exactly one cell of each color.",
-    "answer": 12
+    "answer": "12"
   },
   {
     "question": "Point $X$ lies on diagonal $\\overline{AC}$ of rectangle $ABCD$ such that $AX=11$, $CX=1$, and triangle $BXD$ has area $18$. Given that $BX<DX$, compute $BX$.",
@@ -457,19 +457,19 @@
   },
   {
     "question": "Compute the sum of the distinct prime factors of $20202525$.",
-    "answer": 243
+    "answer": "243"
   },
   {
     "question": "Suppose $S$ and $T$ are two sets of distinct positive integers, each with $15$ elements, such that $S$ and $T$ have no elements in common. Further suppose\n\\[\\operatorname{sum}(S)=\\operatorname{sum}(T)=k,\\]\nwhere $\\operatorname{sum}(A)$ denotes the sum of the elements of $A$. Compute the minimum possible value of $k$.",
-    "answer": 233
+    "answer": "233"
   },
   {
     "question": "Compute the number of positive divisors of $10^{20}$ that leave a remainder of $1$ when divided by $9$.",
-    "answer": 75
+    "answer": "75"
   },
   {
     "question": "Jessica has a non-square rectangular sheet of paper with all $4$ corners colored differently. She repeats the following process $8$ times: she picks one of the rectangle's two axes of symmetry, then flips the rectangle over that axis. Compute the number of ways she can do this so that each corner ends up in its original position.",
-    "answer": 128
+    "answer": "128"
   },
   {
     "question": "Let $ABCD$ be a right trapezoid such that $\\angle ABC=\\angle BCD=90^\\circ$ and the circle with diameter $\\overline{AD}$ is tangent to side $\\overline{BC}$. Given that $AB=7$ and $BC=8$, compute $CD$.",
@@ -485,7 +485,7 @@
   },
   {
     "question": "Let $a_1$, $a_2$, $a_3$, $a_4$, and $a_5$ be the five distinct complex solutions of $x^5-20x+25=0$. Compute $a_1^4+a_2^4+a_3^4+a_4^4+a_5^4$.",
-    "answer": 80
+    "answer": "80"
   },
   {
     "question": "Let $P$ be a point inside equilateral triangle $ABC$ such that $\\angle BPC=150^\\circ$. Given that circumradii of triangle $ABP$ and triangle $ACP$ are $3$ and $5$, respectively, compute $AP$.",
@@ -493,15 +493,15 @@
   },
   {
     "question": "Compute the number of ways to divide a $6\\times 6$ square into $36$ triangles, each of which has side lengths $\\sqrt{2}$, $\\sqrt{2}$, and $2$. (Rotations and reflections of a division are considered distinct divisions.)",
-    "answer": 4096
+    "answer": "4096"
   },
   {
     "question": "Compute the number of ordered triples of positive integers $(a,b,c)$ such that $b$ is a divisor of $2025$ and $\\frac{a}{b}+\\frac{b}{c}=\\frac{a}{c}$.",
-    "answer": 105
+    "answer": "105"
   },
   {
     "question": "Suppose that $ABCD$ and $AXYZ$ are squares with side lengths $10$ and $7$, respectively. Given that $X$ lies inside triangle $ABY$ and $Y$ lies on segment $\\overline{BD}$, compute the area of triangle $BXC$.",
-    "answer": 25
+    "answer": "25"
   },
   {
     "question": "Sarunyu starts at a vertex of a regular $7$-gon. At each step, he chooses an unvisited vertex uniformly at random and walks to it along a straight line. He continues until all vertices are visited, and then walks back to his starting vertex along a straight line. A self-intersection occurs when two of his steps cross strictly inside the $7$-gon. Compute the expected number of self-intersections in Sarunyu's walk.",
@@ -509,7 +509,7 @@
   },
   {
     "question": "Suppose that $a$, $b$, and $c$ are pairwise distinct nonzero complex numbers such that\n\\[a^3-4a^2+5bc=b^3-4b^2+5ac=c^3-4c^2+5ab=67.\\]\nCompute $abc$.",
-    "answer": 42
+    "answer": "42"
   },
   {
     "question": "Jacopo and Srinivas are playing a game with a bag of marbles. The bag starts with $6$ red marbles and $6$ blue marbles. Jacopo begins by drawing a marble from the bag, uniformly at random. When either player draws a marble, if it is red, the same player draws the next marble; otherwise, the other player draws the next marble (uniformly at random). All marbles are drawn without replacement. This process continues until all $12$ marbles have been drawn. Compute the expected number of marbles that Jacopo draws.",
@@ -521,7 +521,7 @@
   },
   {
     "question": "Jacob finished a rather hectic $9$ holes of golf: he scored a $1$ on the first hole, a $2$ on the second hole, and so on, ending with a $9$ on the ninth hole. Each hole is assigned a par of $3$, $4$, or $5$. For each hole, Jacob subtracts its par from his score on that hole. Given that these $9$ (possibly negative) differences can be arranged to form a sequence of $9$ consecutive integers, compute the number of ways the pars could have been assigned to the holes.",
-    "answer": 57
+    "answer": "57"
   },
   {
     "question": "Rectangles $ABXP$ and $CDXQ$ lie inside semicircle $S$ such that $A$, $B$, $C$, and $D$ lie on the arc of $S$, and $P$ and $Q$ lie on the diameter of $S$. Given that $BX=7$, $PX=6$, and $QX=8$, compute $DX$.",
@@ -529,15 +529,15 @@
   },
   {
     "question": "Let $a_1,a_2,a_3,\\ldots$ be a sequence of integers such that $a_1=2$ and $a_{n+1}=a_n^7-a_n+1$ for all $n\\ge 1$. Compute the remainder when $a_{500}$ is divided by $7^3$.",
-    "answer": 274
+    "answer": "274"
   },
   {
     "question": "Let $S$ be the set of integers between $0$ and $100$ (inclusive). Compute the number of ways to color each element of $S$ either red, green, or blue such that for all elements $x$ and $y$ of $S$ with $|x-y|-1$ divisible by $3$, the colors of $x$ and $y$ are different.",
-    "answer": 606
+    "answer": "606"
   },
   {
     "question": "Compute the smallest positive integer multiple of $10001$ with all of its digits distinct (when written in base $10$).",
-    "answer": 2650134987
+    "answer": "2650134987"
   },
   {
     "question": "Point $P$ lies inside triangle $ABC$ such that $BP=PC$ and $\\angle APC-\\angle APB=60^\\circ$. Given that $AP=12$, $AB=20$, and $AC=25$, compute $BC$.",
@@ -549,7 +549,7 @@
   },
   {
     "question": "Compute the smallest positive integer $n$ for which $n^n$ (written in base $10$) ends in $123$.",
-    "answer": 867
+    "answer": "867"
   },
   {
     "question": "Four points $A$, $B$, $C$, and $D$ lie on a circle with radius $2$ such that $CD=3$, $CA=CB$, and $DA-DB=1$. Compute the maximum possible value of $AB$.",
@@ -561,7 +561,7 @@
   },
   {
     "question": "Eric the monkey has no bananas. Every morning, Eric may optionally go to the supermarket to buy a single bunch of exactly $5$ bananas. Eric may only go to the supermarket $3$ times. Every night, Eric must eat $1$ banana or else he dies. Compute the number of ways Eric may survive for $15$ nights.",
-    "answer": 35
+    "answer": "35"
   },
   {
     "question": "Let $\\alpha$ be the unique real number such that both $\\alpha+\\sqrt{\\frac{11}{12}}$ and $\\alpha^3+\\sqrt{\\frac{11}{12}}$ are positive and rational. Compute $\\alpha^3+\\sqrt{\\frac{11}{12}}$.",
@@ -577,7 +577,7 @@
   },
   {
     "question": "Let $a_1,a_2,\\ldots$ be a sequence of positive integers such that $a_1=a_2=\\cdots=a_7=1$ and\n\\[a_n=a_{n-1}+10a_{n-7}\\quad\\text{for all } n\\ge 8.\\]\nCompute the remainder when $a_{2026}$ is divided by $10000$.",
-    "answer": 2991
+    "answer": "2991"
   },
   {
     "question": "The country of HMMTland has $100$ cities. Engineers propose a tunnel between every pair of cities and randomly assign the distinct construction costs $1,2,\\ldots,\\binom{100}{2}$ to the proposed tunnels, with every assignment equally likely. Each city funds its single cheapest incident tunnel. A tunnel is built if at least one city funds it. If more than one city funds it, it is still built only once. Compute the expected number of connected components in the resulting tunnel system.\n(A connected component is a maximal nonempty set of cities such that every city in the set is reachable from every other city in the set by traveling through built tunnels.)",
@@ -585,7 +585,7 @@
   },
   {
     "question": "Ariel is organizing her collection of human treasures. She can divide her dinglehoppers evenly into groups of $102$, and her snarfblatts evenly into groups of $103$. When she combines all of her dinglehoppers and snarfblatts, she can divide them evenly into groups of $100$. Compute the minimum possible (nonzero) total number of dinglehoppers and snarfblatts in Ariel's collection.",
-    "answer": 3500
+    "answer": "3500"
   },
   {
     "question": "After some recent incidents, Snow White has decided to start eating apples again. She eats $1$ apple on day $1$. For each positive integer $n\\ge 2$, she eats $n$ times as many apples on day $n$ as she did on all previous days combined. Compute the number of apples Snow White eats on day $2026$.",
@@ -593,7 +593,7 @@
   },
   {
     "question": "Rapunzel's hair is getting too long again, so she decides to cut it every day for the next $6$ days. At the start of the first day, her hair is $2026$ feet long. First, she chooses a positive integer $m$. Then, on the $n^{\\text{th}}$ day, she cuts $\\frac{m}{n}$ feet off her hair, then cuts $\\frac{1}{n+1}$ of her remaining hair length off. Suppose that Rapunzel's hair does not grow back, and that at the end of each of the $6$ days, her hair length is an integer number of feet. Compute the smallest possible value of $m$.",
-    "answer": 74
+    "answer": "74"
   },
   {
     "question": "Raya is flying on the dragon Sisu over Kumandra when they spot a small circular island they want to reach. Initially, Raya and Sisu are directly above the point $(0,0)$. The island consists of all points $(x,y)$ satisfying\n\\[(x-4)^2+(y-6)^2\\le 1.\\]\nWithout wind, Sisu can fly at $2$ units per hour in any direction. Additionally, the wind blows Sisu in the positive $x$-direction at a constant rate of $1$ unit per hour. Compute the minimum amount of time, in hours, before Raya and Sisu can be directly above any point on the island. (Assume that they remain at a constant altitude for the entirety of their flight.)",
@@ -609,15 +609,15 @@
   },
   {
     "question": "Jerry and Sophie are each given a number. They are both told the following information:\n- Their numbers are distinct integers between $2$ and $50$, inclusive.\n- Jerry's number is an integer power of Sophie's number.\nHowever, neither of them can determine the other's number given this information. Compute the sum of their numbers.",
-    "answer": 18
+    "answer": "18"
   },
   {
     "question": "Across all positive integers $m$ and $n$, compute the least possible integer value of\n\\[(\\sqrt{21}+\\sqrt{55})^2+(\\sqrt{m}-\\sqrt{n})^2.\\]",
-    "answer": 144
+    "answer": "144"
   },
   {
     "question": "Let $F_0,F_1,F_2,\\ldots$ be a sequence of positive integers with $F_0=F_1=F_2=\\cdots=F_{2025}=1$ and $F_i=F_{i-2025}+F_{i-2026}$ for all positive integers $i\\ge 2026$. Compute the number of positive integers $n<2026$ such that there exists a positive integer $k$ satisfying $F_k=n$.",
-    "answer": 64
+    "answer": "64"
   },
   {
     "question": "A right circular cone with apex $A$ has base radius $1$ and height $7$. Two perpendicular planes are tangent to the cone's lateral surface along segments $\\overline{AP}$ and $\\overline{AQ}$, where $P$ and $Q$ lie on the base of the cone. Compute $PQ$.",
@@ -625,11 +625,11 @@
   },
   {
     "question": "Given that $a$ and $b$ are integers greater than $1$ such that $\\frac{a+b^2}{a^2}$ is an integer, compute the least possible value of $b$.",
-    "answer": 35
+    "answer": "35"
   },
   {
     "question": "Alice has $8$ balls labeled $1,2,3,\\ldots,8$ and $8$ boxes labeled $1,2,3,\\ldots,8$. Compute the number of ways for Alice to place exactly $1$ ball in every box such that exactly $1$ ball is labeled with a strictly higher number than its box.",
-    "answer": 247
+    "answer": "247"
   },
   {
     "question": "Let $ABC$ be a triangle with $AB=13$, $BC=14$, and $CA=15$. Point $D$ is chosen on segment $BC$. Points $P$ and $Q$ are such that $\\angle PBC=90^\\circ$, $\\angle QCB=90^\\circ$, and $APDQ$ is a kite with axis of symmetry $PQ$. Suppose that $D$ is chosen such that $\\angle PAQ$ is maximized. Compute $AD$.",
@@ -641,11 +641,11 @@
   },
   {
     "question": "Compute the number of nine-letter strings consisting of three $A$'s, three $B$'s, and three $C$'s such that each $A$ appears directly next to another $A$, each $B$ appears directly next to another $B$, and each $C$ appears directly next to another $C$.",
-    "answer": 6
+    "answer": "6"
   },
   {
     "question": "Compute the greatest $2$-digit positive integer $\\underline{ab}$ such that $\\underline{ab}+\\underline{ba}$ is a perfect square.",
-    "answer": 92
+    "answer": "92"
   },
   {
     "question": "Snow White and the seven dwarfs are sitting in a circle facing inward. Initially, Snow White holds a basket containing $100$ apples, of which $1$ is poisoned and the rest are harmless. Every minute, whoever is holding the basket must choose an apple uniformly and independently at random from the basket and eat it, then pass the basket to the person to their left. This process continues until someone eats the poisoned apple.\nCompute the probability that Snow White does not eat the poisoned apple.",
@@ -653,7 +653,7 @@
   },
   {
     "question": "Suppose $P(x)$ is a quadratic polynomial with real coefficients for which $P(10)-P(1)-P(9)=62$ and $P(10)-P(2)-P(8)=118$. Compute $P(10)-P(3)-P(7)$.",
-    "answer": 158
+    "answer": "158"
   },
   {
     "question": "Hannah has $16$ colored pencils of different colors and is drawing a tricolor flag with $3$ horizontal stripes. The pencils come in $8$ pairs of complementary colors. Hannah randomly colors each stripe such that no two stripes have exactly the same color. Compute the probability that no two adjacent stripes have complementary colors.",
@@ -665,11 +665,11 @@
   },
   {
     "question": "Compute the smallest positive integer $n\\ge 5$ such that\n- $\\binom{n}{0}$ divides $\\binom{n}{1}$,\n- $\\binom{n}{1}$ divides $\\binom{n}{2}$,\n- $\\binom{n}{2}$ divides $\\binom{n}{3}$,\n- $\\binom{n}{3}$ divides $\\binom{n}{4}$,\n- $\\binom{n}{4}$ divides $\\binom{n}{5}$.",
-    "answer": 59
+    "answer": "59"
   },
   {
     "question": "A circular necklace has $20$ red beads and $30$ green beads. Stella cuts the necklace into two halves, each with an equal number of beads, and takes one of the halves. The beads are arranged such that across all the ways Stella could have cut the necklace, the minimum possible number of red beads in Stella's half is $6$, and the minimum possible number of green beads in Stella's half is $N$. Compute the maximum possible value of $N$ across all such arrangements of beads.",
-    "answer": 11
+    "answer": "11"
   },
   {
     "question": "Suppose $a_1,a_2,a_3,a_4$ is a geometric sequence of real numbers satisfying $a_2+a_3=20$ and $a_1+a_4=26$. Compute $\\sqrt[3]{a_1}+\\sqrt[3]{a_4}$.",
@@ -677,11 +677,11 @@
   },
   {
     "question": "Let $N$ be the smallest positive integer divisible by $2026$ with the property that for every positive divisor $k$ of $N$, the number of positive divisors of $k$ is also a divisor of $N$. Compute $\\frac{N}{2026}$.",
-    "answer": 240
+    "answer": "240"
   },
   {
     "question": "On Monday, Steve writes a single-digit nonzero multiple of $4$ on a blackboard. Each following day, Steve inserts a nonzero digit at any position into the number on the blackboard—possibly at the front, in the middle, or at the end—such that the number on the blackboard remains a multiple of $4$. Compute the number of $4$-digit numbers that could possibly appear on the blackboard on Thursday.",
-    "answer": 648
+    "answer": "648"
   },
   {
     "question": "Point $D$ lies on side $\\overline{BC}$ of triangle $ABC$ such that $AB=BD=14$ and $DC=9$. Let $T$ be a point on line $AD$ such that $\\angle BCT=90^\\circ$ and $D$ lies between $A$ and $T$. Compute the minimum possible value of $AT$.",
@@ -689,7 +689,7 @@
   },
   {
     "question": "Let $\\frac{a_1}{a_2}$, $\\frac{b_1}{b_2}$, $\\frac{c_1}{c_2}$, and $\\frac{d_1}{d_2}$ be four positive simplified fractions for which\n\\[\\frac{a_1}{a_2}\\cdot\\frac{b_1}{b_2}\\cdot\\frac{c_1}{c_2}=\\frac{d_1}{d_2}.\\]\nGiven that $a_1a_2=720$, $b_1b_2=108$, and $c_1c_2=250$, compute the minimum possible value of $d_1d_2$.",
-    "answer": 150
+    "answer": "150"
   },
   {
     "question": "Let $ABC$ be a triangle with $BC=8$. Let $\\omega$ be the circle centered at $A$ passing through the midpoint of side $\\overline{BC}$. Suppose that there exist parallel tangent lines to $\\omega$ through $B$ and $C$. Given that the distance from $A$ to $BC$ is $3$, compute the radius of $\\omega$.",
@@ -697,15 +697,15 @@
   },
   {
     "question": "Compute the number of $10$-letter strings of $A$'s and $B$'s that contain the same number of substrings of the form $ABB$ as substrings of the form $BBA$.",
-    "answer": 640
+    "answer": "640"
   },
   {
     "question": "Compute the sum of the digits in the base $10$ representation of\n\\[\\left\\lfloor 10^{99}\\cdot\\frac{100008}{700007}\\right\\rfloor.\\]\n(Here, $\\lfloor x\\rfloor$ denotes the greatest integer less than or equal to $x$.)",
-    "answer": 440
+    "answer": "440"
   },
   {
     "question": "Call a set $S$ of distinct positive integers divisorful if for any ordered triple $(a,b,c)$ consisting of not necessarily distinct elements of $S$, $a$ divides $bc$. Compute the least positive integer $n$ such that there exists a divisorful set with exactly $25$ elements containing $n$.",
-    "answer": 720
+    "answer": "720"
   },
   {
     "question": "Gregasaurus has a unit square piece of paper with a red dot in one of its corners. A fold consists of the following:\n(a) Selecting a line $\\ell$ passing through the interior of the square that divides the square into two regions.\n(b) Picking one of the two regions, and reflecting it across $\\ell$.\nGregasaurus folds the square exactly once. Compute the area of the smallest region $R$ such that the red dot must remain in $R$, no matter how Gregasaurus folds the square.",
@@ -721,7 +721,7 @@
   },
   {
     "question": "Crystal writes two $5$-digit positive integers in her journal using every digit exactly once (where leading zeros are not allowed). Compute the maximum possible sum of the digits of the absolute difference between her numbers.",
-    "answer": 40
+    "answer": "40"
   },
   {
     "question": "One hundred players $P_1,P_2,\\ldots,P_{100}$ are playing a game. Each player $P_k$ has an unfair coin that lands heads with probability $p_k$. On the $n^{\\text{th}}$ turn of the game, player $P_n$ flips their coin, where indices are taken modulo $100$. If it lands heads, the game ends immediately and they win. Otherwise, the game continues with the next player's turn.\nGiven that each player has a $\\frac{1}{100}$ probability of winning and that $p_{100}=\\frac{6}{7}$, compute $p_1$.",
@@ -741,7 +741,7 @@
   },
   {
     "question": "The decimal expansion of $1/179$ has a repeating period of length $178$. Compute the sum of the squares of the digits in this period.",
-    "answer": 5049
+    "answer": "5049"
   },
   {
     "question": "What is the probability that a randomly selected letter of the alphabet is in “CARNEGIE MELLON”?",
@@ -749,7 +749,7 @@
   },
   {
     "question": "Eight CMIMC board members are selected for a competitive math exam out of $100$ points. Six of their scores are $85$, $81$, $94$, $82$, $75$, and $87$. If they need to average at least $85$ to win a team prize, what minimum average score must the other two members have?",
-    "answer": 88
+    "answer": "88"
   },
   {
     "question": "You are given a circle $C$, and a $45^\\circ-45^\\circ-90^\\circ$ triangle with one of its legs coinciding with a diameter of $C$. The area of the part of the triangle not contained within the circle is $10$. Calculate the area of the circle.",
@@ -757,11 +757,11 @@
   },
   {
     "question": "Nayon writes out the numbers $1,2,3,\\ldots,2026$. How many $5$'s does she write down?",
-    "answer": 603
+    "answer": "603"
   },
   {
     "question": "Find the unique solution to the equation\n\\[(1+2+3+\\cdots+x)^2-(1+2+3+\\cdots+(x-1))^2=4096\\]",
-    "answer": 16
+    "answer": "16"
   },
   {
     "question": "A quadrilateral $ABCD$ has perpendicular diagonals. Three of its side lengths are $29$, $35$, and $53$, where the side with length $29$ and the side with length $53$ are on opposite sides. Find the minimum length of the fourth side.",
@@ -769,7 +769,7 @@
   },
   {
     "question": "Find the number of values $1\\le n\\le 100$ such that $v_2(n!)=n-1$, where $v_2(n!)$ represents the exponent of $2$ in the prime factorization of $n!$.",
-    "answer": 7
+    "answer": "7"
   },
   {
     "question": "Suppose that $x$ and $y$ are real numbers that $x^2y+xy^2=80$ and $(x+3)(y+3)=43$. What is the value of $\\frac{x}{y}+\\frac{y}{x}$?",
@@ -777,7 +777,7 @@
   },
   {
     "question": "Nivek, Newo, TB and Alle have just gotten back the Precalculus math test which they all got an integer between $1$ and $9$, inclusive. They are trying to guess each other's scores and say the following:\n- Nivek: My score is even\n- Newo: My score is higher than Nivek's\n- TB: I know who has the lowest score!\n- Alle: That means the absolute value difference of TB's score and Newo's score is my score!\nIf all four kids have different scores, what is the maximum sum of all their scores?",
-    "answer": 24
+    "answer": "24"
   },
   {
     "question": "Semicircle $\\Gamma$ is inscribed inside square $ABCD$ with $AB=1$ such that $\\Gamma$ is tangent to sides $AB$ and $DA$. Compute the radius of $\\Gamma$.",
@@ -785,7 +785,7 @@
   },
   {
     "question": "Three regular hexagons with side lengths $1$, $10$, and $100$ share a common center $O$. How many subsets of nine distinct vertices, chosen from the eighteen vertices of the three hexagons, have centroid $O$?",
-    "answer": 128
+    "answer": "128"
   },
   {
     "question": "In the land of Twodia, Jane rolls a fair three-sided die with sides labelled $1$, $2$, and $3$. Her favorite number is $5$, so she rolls continuously until the sum of her rolls is greater than or equal to $5$, at which point she stops. What is the expected number of rolls it takes for Jane to stop?",
@@ -797,11 +797,11 @@
   },
   {
     "question": "If a regular $13$-gon is inscribed in a circle. Then how many triangles with vertices from the $13$-gon contain the center of the circle?",
-    "answer": 91
+    "answer": "91"
   },
   {
     "question": "Find the number of trailing zeros in the base-ten representation of\n\\[1+\\sum_{k=1}^{2026}k\\cdot k!\\]",
-    "answer": 505
+    "answer": "505"
   },
   {
     "question": "Find the unique real solution to the equation\n\\[u^5+10u^3+5u=4u^4+8u^2+\\frac{4}{5}\\]",
@@ -809,15 +809,15 @@
   },
   {
     "question": "For a given integer $n$, define\n\\[S(n)=\\underbrace{666\\ldots666}_{n\\text{ 6's}}.\\]\nFind the unique positive integer $n$ such that the sum of the digits of $S(n)^2$ (in base ten) is $666$.",
-    "answer": 74
+    "answer": "74"
   },
   {
     "question": "The number $1010101$ can be written as the sum of two squares two ways, where $b,c$ are distinct positive integers, and $a,d$ are positive integers that comprise only of ones and zeros in their base-ten representations:\n\\[1010101=a^2+b^2=c^2+d^2\\]\nFind the value of $b+c$.",
-    "answer": 1089
+    "answer": "1089"
   },
   {
     "question": "Let $x_0=67$. Define the following recurrence $x_{n+1}=6x_n+7$. Compute $x_{2026}\\bmod 67$.",
-    "answer": 13
+    "answer": "13"
   },
   {
     "question": "The equation $x\\cdot\\left(\\sqrt{5-x^2}+\\sqrt{9-x^2}\\right)=6$ has solutions $x_1$ and $x_2$. Find $x_1^2+x_2^2$.",
@@ -829,7 +829,7 @@
   },
   {
     "question": "Jin has a cube with side length $n$. Out of the $6$ faces, he colored some faces red. Afterwards, he cuts these cubes into unit cubes and counted that there are $1313$ unit cubes with at least $1$ face colored red. Given that he colored at least $4$ faces red, what is $n$?",
-    "answer": 17
+    "answer": "17"
   },
   {
     "question": "Let $C_1,C_2$ be two cones each with base radius $1$ and height $\\sqrt{11}$. The cones are right circular cones whose bases lie in the same plane, with both vertices on the same side of that plane. The center of the base of $C_1$ lies on the circle of $C_2$. Find the area of the largest circle (not necessarily parallel to the bases of the cones) that lies in both $C_1$ and $C_2$.",
@@ -841,19 +841,19 @@
   },
   {
     "question": "Let $P$ be a monic cubic polynomial with $P(0)=-2$, and roots $p,q,r$. Suppose that $p^2+q^2+r^2=2$ and $\\frac{1}{pq+1}+\\frac{1}{qr+1}+\\frac{1}{rp+1}=\\frac{5}{2}$. Find the value of $P(1)$.",
-    "answer": 22
+    "answer": "22"
   },
   {
     "question": "You are handing out some positive integer number of candies to Alice, Bob, and Carol, and they each receive $\\frac{1}{4}$, $\\frac{1}{6}$, and $\\frac{1}{8}$ of the total number of candies, respectively. Afterwards, you realize the leftover candies can be split evenly between Alice, Bob, Carol, and yourself. What's the lowest number of candies you could've started with?",
-    "answer": 96
+    "answer": "96"
   },
   {
     "question": "The average temperature in Pittsburgh, PA over the past $12$ days was $23^\\circ F$. If no temperature occurred more than twice, every temperature was an integer, and the minimum temperature was $15^\\circ F$, find the maximum possible temperature in any of these $12$ days.",
-    "answer": 86
+    "answer": "86"
   },
   {
     "question": "Let $k$ be the sum of the first $2^{89}-1$ positive integers. It is a fact that $k$ has $178$ factors. If $n$ is the sum of the first $2^{89}-1$ positive cubes, how many factors does $n$ have?",
-    "answer": 531
+    "answer": "531"
   },
   {
     "question": "Consider the arithmetic sequence $a_1,a_2,\\ldots,a_{43}$ with common difference of $d>0$ and $a_{22}=1$. Given that\n\\[\\frac{1}{a_1\\cdot a_2\\cdot a_3}+\\frac{1}{a_2\\cdot a_3\\cdot a_4}+\\cdots+\\frac{1}{a_{41}\\cdot a_{42}\\cdot a_{43}}=41,\\]\ncompute $d$.",
@@ -861,19 +861,19 @@
   },
   {
     "question": "Find the largest prime $p$ such that $\\sqrt{1024+3p}$ is an integer.",
-    "answer": 67
+    "answer": "67"
   },
   {
     "question": "How many multiples of $3$ are in the $2026$th row of Pascal's Triangle, i.e. the row with $2027$ entries? (We number the rows starting from $0$.)",
-    "answer": 1991
+    "answer": "1991"
   },
   {
     "question": "Consider the solutions to\n\\[3x^2+4xy+y^2+2x+4y\\equiv 1\\pmod{83}\\]\nwhere $x,y$ are nonnegative integers less than $83$. For how many values of $x$ does there exist a solution for $y$?",
-    "answer": 42
+    "answer": "42"
   },
   {
     "question": "Compute $\\tan^4(20^\\circ)+\\tan^4(40^\\circ)+\\tan^4(60^\\circ)+\\tan^4(80^\\circ)$.",
-    "answer": 1044
+    "answer": "1044"
   },
   {
     "question": "Let the set $A=\\{1,4,9,\\ldots,2025\\}$ where $A$ contains all positive perfect squares up to $2025$. Two elements of $A$ are selected at random without replacement. Find the probability that their difference is a multiple of $3$.",
@@ -885,19 +885,19 @@
   },
   {
     "question": "I'm going to write $100$ numbers $a_1,\\ldots,a_{100}$. For $a_1$ through $a_6$, I independently assign each of them a random integer between $0$ and $6$ inclusive. For $i>6$, I write $a_i=\\operatorname{MEX}(\\{a_{i-1},\\ldots,a_{i-6}\\})$, where $\\operatorname{MEX}(S)$ denotes the smallest nonnegative integer which is not in the set $S$. The probability that $a_{100}=6$ can be written as $\\frac{m}{n}$ where $\\gcd(m,n)=1$. Find $m+n$.",
-    "answer": 18607
+    "answer": "18607"
   },
   {
     "question": "What is the average value of the product $abc$ over all ordered triples of non-negative integers $(a,b,c)$ where $a+b+c=100$?",
-    "answer": 16170
+    "answer": "16170"
   },
   {
     "question": "Three airlines operate flights that fly between $2026$ cities. Each flight is operated by one airline and connects two cities in both ways. The three airlines want to make sure that if any one of the airlines stops operating, each city can still be reached from any other city via some path of flights operated by the other two airlines. Compute the minimum number of total flights needed across all three airlines for this to be possible.",
-    "answer": 3038
+    "answer": "3038"
   },
   {
     "question": "For an undirected simple graph $G$, consider the following triangle toggling operation: Select distinct vertices $u,v,w$, and toggle each of $(u,v),(v,w),(w,u)$ (here, toggling means that if the edge exists, remove it, otherwise add it). What is the maximum integer $E$ such that given any undirected simple graph $G$ on $2025$ vertices, one can apply the triangle toggling operation a finite number of times to create a graph with at least $E$ edges?",
-    "answer": 2048288
+    "answer": "2048288"
   },
   {
     "question": "Consider $S=\\{1,2,3,\\ldots,2027^2\\}$. Find the number of $2026$-sized subsets of $S$, such that the product of the elements in the subset is $1\\bmod 2027$.",
@@ -905,7 +905,7 @@
   },
   {
     "question": "Consider triangle $\\triangle ABC$ with side lengths $6$, $7$, and $10$. Sebastian places a point $P$ somewhere in the plane and calculates $\\max(AP,BP,CP)$. What is the minimum possible number he could have calculated?",
-    "answer": 5
+    "answer": "5"
   },
   {
     "question": "Two spheres are externally tangent to each other, one with radius $7$ and one with radius $5$. What is the side length of the smallest cube that fully contains both?",
@@ -913,7 +913,7 @@
   },
   {
     "question": "Non-degenerate triangle $ABC$ has side lengths $n,n+1,n+2$, where $n$ is an integer. Interestingly, the median altitude of this triangle is also an integer. Find the sum of the three lowest possible $n$.",
-    "answer": 67
+    "answer": "67"
   },
   {
     "question": "A cone has a circular base with a radius of $4$. Its vertex is $6$ units directly above the base, but it is offset from the center axis by $2$ units. As the vertex rotates in a full circle around that center point (maintaining its height of $6$), the slanted cone sweeps through space. What is the total volume of the solid formed by this motion?",
@@ -921,7 +921,7 @@
   },
   {
     "question": "Let $\\triangle ABC$ be an isosceles triangle with $AB=AC$. Let $D\\neq B$ be the point on line $\\overline{BC}$ such that the circle passing through $A$, $B$, and $D$ is tangent to line $\\overline{AC}$ at $A$. Let $E$ be the point on line $\\overline{BC}$ such that $AE\\perp AC$. Given that $CD=30$ and $AE=3AC$, compute the area of $\\triangle ADE$.",
-    "answer": 270
+    "answer": "270"
   },
   {
     "question": "Let $ABCD$ be a convex quadrilateral such that $AB=8$, $BC=27$, $CD=36$. Let $M$ and $N$ be the midpoints of $AC$, $BD$ respectively. Suppose that the angle bisectors of $\\angle CBA$, $\\angle DAB$ intersect at a point $L$, and that $L$ lies on $MN$. Finally, suppose that $\\cos(\\angle CDA)=\\frac{11}{23}$. Find the area of $\\triangle LAB$.",
@@ -933,11 +933,11 @@
   },
   {
     "question": "Equiangular hexagon $NARUTO$ has sides $NA=5$, $AR=4$, $RU=1$, $UT=7$, $TO=2$, and $ON=3$. If the area of $NARUTO$ can be expressed as $\\frac{a\\sqrt{b}}{c}$ in simplest form, find the value of $a+b+c$.",
-    "answer": 40
+    "answer": "40"
   },
   {
     "question": "Jenny draws a $2\\times 20$ lattice. She picks one lattice point to be red and a different lattice point to be blue. And then she challenges Sam to draw a path from red to blue, where each segment of the path is $1$ unit long and in cardinal directions, and going through each lattice point exactly once (excluding the start and end points). For how many choices of red and blue lattice points is it possible for Sam to succeed.",
-    "answer": 764
+    "answer": "764"
   },
   {
     "question": "James runs a business making customized helmets, and recently received a commission from Michael. Michael's head shape is quite strange however, so he sent James a front, side, and top down view of his head. In each of the three images, Michael's head appears to be a circle of radius $1$. Given that James only makes spherical helmets, he is wondering: What is the minimum $R$ such that Michael's head is guaranteed to fit in a sphere of radius $R$?",
@@ -949,7 +949,7 @@
   },
   {
     "question": "The superfactorial of a positive integer $n$ is $F(n)=1!\\cdot 2!\\cdot 3!\\cdots n!$.\nFind the product of all positive integers $n\\le 20$ such that there exists a positive integer $m$ where $\\frac{F(n)}{m!}$ and $\\frac{F(n)}{(m+1)!}$ are both perfect squares.",
-    "answer": 1792
+    "answer": "1792"
   },
   {
     "question": "An $8$-sided die is crafted, and the probability $p_i$ of the $i$-th face being rolled is generated as follows: $p_1$ is a uniformly random number from $0$ to $1$, $p_k$ is a uniformly random number from $0$ to $1-\\sum_{i=1}^{k-1}p_i$ for all $k$ from $2$ to $7$, with the $p_k$ generated iteratively in order. The $8$th side has all the leftover probability; $p_8=1-\\sum_{i=1}^{7}p_i$. This die is then rolled $8$ times. Find the probability that in these $8$ rolls, each face from $1$ to $8$ shows up exactly once.",
@@ -957,7 +957,7 @@
   },
   {
     "question": "The products in an $n\\times n$ multiplication table are summed up to obtain $S$. Find the smallest $n>1$ such that $S$ has exactly $n$ factors.",
-    "answer": 45
+    "answer": "45"
   },
   {
     "question": "Let $\\triangle ABC$ be a right triangle with $AB=33$, $BC=44$, $AC=55$. Let $X,Y$ be on the sides $AB,BC$ respectively such that $AX=11$, $CY=11$. Let $AY$ intersect $CX$ at $P$. Then, let $E,F$ be on $AX,CY$ such that $XE=CF$. Then, let $EF$ intersect $AY,CX$ at the points $R$ and $S$ respectively. Find the minimum circumradius of the triangle $\\triangle PRS$.",
@@ -965,31 +965,31 @@
   },
   {
     "question": "Suppose $P(x)$ is a polynomial of degree $2024$ such that for all $0\\le n\\le 2024$, we have $P(n)=F_n$. (Here, $F_n$ is the Fibonacci sequence given by $F_0=0$, $F_1=1$, and $F_n=F_{n-1}+F_{n-2}$ for $n\\ge 2$.) Find $P(2025)$.",
-    "answer": 0
+    "answer": "0"
   },
   {
     "question": "How many $3$-digit numbers are multiples of $4$, and when reversed remain $3$-digit multiples of $4$?",
-    "answer": 40
+    "answer": "40"
   },
   {
     "question": "Violet is buying a hoodie from the CMU bookstore after stashing years of coupons. She has $2$ copies of Coupon A, which decreases the (possibly already discounted) price by a fixed percentage, as well as $1$ copy of Coupon B, which decreases the price by a fixed dollar amount. The cashier rings her total as $\\$81$, but Violet complains to the manager since the total can also be $\\$75$ or $\\$67$ by switching the order of the coupons. What is the original price of the hoodie?",
-    "answer": 176
+    "answer": "176"
   },
   {
     "question": "Find the number of intersections between the graphs of $y=x^{1013}+10$ and $y=x^{2026}-10$ on the $xy$-plane.",
-    "answer": 2
+    "answer": "2"
   },
   {
     "question": "Let $S(n)$ be the sum of digits in the number $n$. For instance, $S(15)=6$ and $S(104)=5$. How many digits are in the lowest number $n$ satisfying $S(n)=2026$?",
-    "answer": 226
+    "answer": "226"
   },
   {
     "question": "Compute $\\binom{10}{4}+2\\binom{9}{4}+3\\binom{8}{4}+\\cdots+7\\binom{4}{4}$.",
-    "answer": 924
+    "answer": "924"
   },
   {
     "question": "Alice, Bob, and Charlie are driving down a straight road at a constant speed in with Alice on the left and Charlie on the right. Initially, the three of them line up at the starting line such that the distance between Alice and Bob is twice the distance between Bob and Charlie. Alice drives at a speed of $37$ mph and Bob drives at a speed of $43$ mph. Charlie drives at a speed so that Bob's car always lies on the straight line of sight from Alice's car to Charlie's car, completely blocking Alice's view of Charlie. Compute Charlie's speed in mph.",
-    "answer": 46
+    "answer": "46"
   },
   {
     "question": "Four points are connected to form a square. On each of the points, there is one ant. During each \"turn\", an ant has a $\\frac{1}{2}$ chance of moving to either of the two points directly adjacent to it.\nAfter $2027$ turns, determine the probability that two of the ants share a point, and the other two ants are the only ants on their point.",
@@ -997,19 +997,19 @@
   },
   {
     "question": "Let $x,y$ be real numbers that satisfy the equations\n\\[x^2-6x=8y-y^2\\]\n\\[x^2-\\frac{12}{5}x+y^2-\\frac{16}{5}y=\\frac{r^2}{4}-4\\]\nCompute the sum of all positive real values of $r$ such that there is exactly $1$ ordered pair of $(x,y)$ satisfying this system.",
-    "answer": 20
+    "answer": "20"
   },
   {
     "question": "Find the minimum value of $n$ such that $2^{2026}$ is a factor of $n!$.",
-    "answer": 2034
+    "answer": "2034"
   },
   {
     "question": "A point $X=(a,b)$ in the first quadrant with $a+7=b$ is reflected over the line $y=x$. Then, both points are reflected over the $y$-axis, and then all four points are reflected over the $x$-axis, resulting in eight points of an equiangular octagon. The area of this octagon is $578$ square units. Find $a+b$.",
-    "answer": 19
+    "answer": "19"
   },
   {
     "question": "Bob stands at point $P=(3,10)$ between graphs $f(x)=2^x$ and $g(x)=3^x$. He begins walking straight downwards. Whenever he reaches a point on $f(x)$, he starts walking straight in the negative $x$ direction, and when he reaches a point on $g(x)$, he starts walking straight down in the negative $y$ direction. As he keeps walking, what is the total distance he walks on his journey?",
-    "answer": 12
+    "answer": "12"
   },
   {
     "question": "Consider an $4\\times 4$ chessboard with a randomly assigned arrow (up, down, left, right) on each square. What is the expected number of cycles of size $4$, where a cycle is defined as a closed loop of squares where following the arrows brings you back to where you started?",
@@ -1021,7 +1021,7 @@
   },
   {
     "question": "For how many integers $0\\le n<2^{16}$ is it true that the number of $1$s in the binary representation of $n$ is $10$ and the number of $1$s in the binary representation of $n+2$ is $6$?",
-    "answer": 252
+    "answer": "252"
   },
   {
     "question": "Let $\\triangle ABC$ be a triangle such that $AB=6$, $BC=10$, and $CA=14$.\nLet $D$ be a point chosen outside of $\\triangle ABC$ such that $\\angle ADC=60^\\circ$, points $B$ and $D$ are on opposite sides of line $AC$, and $BD$ has maximum length. What is $AD+CD$?",
@@ -1033,34 +1033,34 @@
   },
   {
     "question": "Let $P(x)=x^3+3x^2+2x+c$. Suppose that the sum of the third powers of the roots of $P$ equals $0$. Compute $c$.",
-    "answer": -3
+    "answer": "-3"
   },
   {
     "question": "Two-digit positive integers $a,b$ are multiplied together to get some product $n$. There exists exactly one pair of positive integers $(x,y)$ such that $xy=n$ and $a<x<y<b$. Find the minimum possible value of $b-a$.",
-    "answer": 8
+    "answer": "8"
   },
   {
     "question": "In the complex plane, the four non-real roots of the polynomial\n\\[P(z)=z^4+8z^2+cz+20\\]\n(where $c>0$ is a real constant) form the vertices of an isosceles trapezoid $\\mathcal{T}$ whose bases are vertical line segments. If the acute interior angle between the longer base and one of the non-parallel legs of $\\mathcal{T}$ is $45^\\circ$, find the area $\\mathcal{T}$.",
-    "answer": 8
+    "answer": "8"
   },
   {
     "question": "Quadrilateral $LYRA$ has $LY=4$ and $RA=9$. It is known that there exists a circle that is tangent to all the sides of $LYRA$ and a circle that passes through all the vertices of $LYRA$. Compute the maximum possible area of $LYRA$.",
-    "answer": 39
+    "answer": "39"
   },
   {
     "question": "Positive integers $x,y$ satisfy the equation $2026=20x+27y$. Find the minimum value of $|x-y|$.",
-    "answer": 12
+    "answer": "12"
   },
   {
     "question": "How many $3\\times 3$ matrices $M$ exist such that each of the six permutations of $[1,2,3]$ appears exactly once as a row or column in $M$?",
-    "answer": 6
+    "answer": "6"
   },
   {
     "question": "Carla, Matt, and William are equally spaced in counterclockwise order on a circular track. Carla and Matt start running towards each other with constant speeds of $20$ ft/s and $26$ ft/s respectively. William also runs at a constant speed $s$ ft/s, and at the point where Carla and Matt first meet, all three happen to meet there. What is the minimum value of $s$?",
-    "answer": 66
+    "answer": "66"
   },
   {
     "question": "Let $ABCD$ be a convex quadrilateral with area $36$. Points $P$, $Q$, $R$, $S$ are chosen on the sides of $ABCD$ such that $AP/PB=CQ/QB=CR/RD=AS/SD=2$ ($P$ on $AB$, $Q$ on $BC$, $R$ on $CD$, and $S$ on $AD$). Find the area of $PQRS$.",
-    "answer": 16
+    "answer": "16"
   }
 ]

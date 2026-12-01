@@ -17,7 +17,7 @@ if __name__ == "__main__":
     parser.add_argument("--max-tokens", type=int)
     parser.add_argument("--gpu-mem-util", type=float, default=0.9)
     parser.add_argument("--temp", type=float, default=0.0)
-    parser.add_argument("--save-dir", type=str)
+    parser.add_argument("--save-dir", default="")
     args = parser.parse_args()
 
     root = DIRS[args.dir]
