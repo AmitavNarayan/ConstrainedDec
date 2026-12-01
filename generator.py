@@ -1,6 +1,7 @@
 from configs import *
 from vllm import LLM, SamplingParams
 from vllm.sampling_params import StructuredOutputsParams
+import random
 MAX_SEED = 2**32-1
 
 class Generator:
