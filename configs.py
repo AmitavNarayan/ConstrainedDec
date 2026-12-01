@@ -57,14 +57,16 @@ class PredConfig:
             self.inst.format(answer_des=self.answer_des, question=q) for q in self.qs
         ]
 
+
 def save(
-    root, m, dcs, gcs, inputs, outputs, acc: list[float] = None, names: list[str] = None
+    root, m, dcs, gcs, inputs, outputs, acc: list[float] = None, save_dir: str = None
 ):
-    os.makedirs(root, exist_ok=True)
+    path = os.path.join(root, save_dir)
+    os.makedirs(path, exist_ok=True)
     stamp = time.strftime("%Y-%m-%d_%H-%M-%S")
     for k, (dc, gc, i, o) in enumerate(zip(dcs, gcs, inputs, outputs, strict=True)):
-        name = names[k] if names else f"{stamp}-config-{k}.json"
-        with open(os.path.join(root, name), "w") as f:
+        name = f"{stamp}-config-{k}.json"
+        with open(os.path.join(path, name), "w") as f:
             json.dump(
                 {
                     "Model Config": asdict(m),
@@ -74,7 +76,7 @@ def save(
                 f,
                 indent=INDENT,
             )
-        with open(os.path.join(root, name.replace("-config-", "-io-")), "w") as f:
+        with open(os.path.join(path, name.replace("-config-", "-io-")), "w") as f:
             json.dump(
                 {
                     "Inputs": i,
@@ -84,18 +86,3 @@ def save(
                 f,
                 indent=INDENT,
             )
-
-
-def load(root, search_terms: list[str] = None):
-    read = lambda f: open(os.path.join(root, f)).read()
-    configs = sorted(
-        f
-        for f in os.listdir(root)
-        if "-config-" in f
-        and (search_terms is None or all([st in read(f) for st in search_terms]))
-    )
-    return {
-        "file": configs,
-        "config": [json.loads(read(c)) for c in configs],
-        "io": [json.loads(read(c.replace("-config-", "-io-"))) for c in configs],
-    }
