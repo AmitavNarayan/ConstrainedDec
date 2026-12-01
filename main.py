@@ -22,14 +22,6 @@ if __name__ == "__main__":
     parser.add_argument("--gpu-mem-util", type=float)
     args = parser.parse_args()
 
-    args.max_tokens = 16384
-    args.max_model_len = 20000
-    args.prompts = ["task", "task,json_format", "adv_task,json_format"]
-    args.model_name = "Qwen3-4B-Instruct-2507-4bit"
-    args.model_origin = "mlx"
-    args.dir = "hpc"
-    args.name = "aime"
-
     root = DIRS[args.dir]
     m = ModelConfig(
         origin=args.model_origin,

@@ -1,0 +1,9 @@
+#!/bin/bash
+uv run --env-file .env python -m main \
+  --model Qwen3-4B-Instruct-2507 \
+  --max-tokens 16384 \
+  --max-model-len 20000 \
+  --prompts task task,json_format adv_task,json_format \
+  --model-origin qwen \
+  --dir hpc \
+  --name aime 
