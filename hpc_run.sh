@@ -8,3 +8,4 @@ uv run --env-file .env python -m main \
   --dir hpc \
   --name gpqa \
   --temp 0.5 \
+  --save-dir insane-placebo
