@@ -6,6 +6,6 @@ uv run --env-file .env python -m main \
   --prompts task task,json_format adv_task,json_format \
   --model-origin qwen \
   --dir hpc \
-  --name aime \
+  --name gpqa \
   --temp 0.7 \
   --max-val -4
