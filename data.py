@@ -112,7 +112,7 @@ INST = {
     {{"Reason": "<your reasoning>", 
     "Units": "<any units required>", 
     "Question": "<the question, restated>",
-    "Answer": <your answer>}}
+    "Answer": "<your answer>"}}
     </format>
     """,
 }
