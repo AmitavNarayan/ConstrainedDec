@@ -7,4 +7,5 @@ uv run --env-file .env python -m main \
   --model-origin qwen \
   --dir hpc \
   --name aime \
-  --temp 0.7
+  --temp 0.7 \
+  --max-val -4
