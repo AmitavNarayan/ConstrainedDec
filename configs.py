@@ -45,9 +45,9 @@ class PredConfig:
             object.__setattr__(self, "answer_des", info["answer_des"])
         ds = load_dataset(info["ds_name"], info["ds_type"], split=info["split"])
         if self.max_idx:
-            if self.max_idx > 0:   
+            if self.max_idx > 0:
                 ds = ds.select(range(self.max_idx))
-            else:   
+            else:
                 ds = concatenate_datasets([ds] * (-self.max_idx))
         object.__setattr__(self, "inst", "".join(INST[msg] for msg in self.msgs))
         object.__setattr__(self, "qs", list(ds[info["q_col_name"]]))
@@ -56,40 +56,6 @@ class PredConfig:
         return [
             self.inst.format(answer_des=self.answer_des, question=q) for q in self.qs
         ]
-
-
-@dataclass(frozen=True)
-class JudgeConfig:
-    msgs: list[str]
-    name: str = "gsm"
-    max_idx: int = None
-    answer_des: str = None
-
-    def __post_init__(self):
-        info = INFO[self.name]
-        if self.answer_des is None:
-            object.__setattr__(self, "answer_des", info["answer_des"])
-        ds = load_dataset(info["ds_name"], info["ds_type"], split=info["split"])
-        if self.max_idx:
-            if self.max_idx > 0:  
-                ds = ds.select(range(self.max_idx))
-            else:
-                ds = concatenate_datasets([ds] * (-self.max_idx))
-        object.__setattr__(self, "inst", "".join(INST[msg] for msg in self.msgs))
-        object.__setattr__(self, "examples", "\n    ".join(info["examples"]))
-        object.__setattr__(self, "ans", list(ds[info["a_col_name"]]))
-
-    def prompts(self, resps: list[str]) -> list[str]:
-        return [
-            self.inst.format(
-                answer_des=self.answer_des, examples=self.examples, response=r
-            )
-            for r in resps
-        ]
-
-    def score(self, preds: list[str]) -> float:
-        return INFO[self.name]["score"](preds, self.ans)
-
 
 def save(
     root, m, dcs, gcs, inputs, outputs, acc: list[float] = None, names: list[str] = None
