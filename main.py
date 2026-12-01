@@ -23,7 +23,6 @@ if __name__ == "__main__":
     parser.add_argument("--temp", type=float, default=0.0)
     args = parser.parse_args()
 
-
     root = DIRS[args.dir]
     m = ModelConfig(
         origin=args.model_origin,
@@ -45,11 +44,7 @@ if __name__ == "__main__":
             for c in res["config"]
         ]
         gcs = [
-            GenConfig(
-                regex_name=dc.name,
-                max_tokens=args.max_tokens,
-                temp=args.temp
-            )
+            GenConfig(regex_name=dc.name, max_tokens=args.max_tokens, temp=args.temp)
             for dc in dcs
         ]
         inputs, outputs = gen.generate(
