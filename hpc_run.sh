@@ -6,5 +6,5 @@ uv run --env-file .env python -m main \
   --prompts task task,json_format adv_task,json_format \
   --model-origin qwen \
   --dir hpc \
-  --name gpqa \
+  --name my_math \
   --temp 0.0 

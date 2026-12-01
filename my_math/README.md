@@ -1,4 +1,4 @@
-Sources (266 problems): PUMaC 2025 (51), AIME 2026 I and II (28), HMMT November 2025 and 2026 (107), CMWMC 2026 (80).
+Sources (266 problems): PUMaC 2025 (51), AIME 2026 I and II (28), HMMT November 2025 and 2026 (107), CMIMC 2026 (31), CMWMC 2026 (49).
 
 Filtered out:
 
@@ -8,9 +8,7 @@ Proofs, bonus, tiebreaker and estimation questions
 Relay problems that depend on a previous answer
 Duplicates (PUMaC B-division repeats of A)
 Integration Bee problems
-CMWMC Team #5 (answer key doesn't match questions)
-
-The full list is in omitted_problems.txt.
+CMIMC Team #5 (answer key doesn't match questions)
 
 
 PUMaC 2025 - Combinatorics A - 2
@@ -115,12 +113,12 @@ HMMT November 2026 - Integration Bee Finals - Sudden Death #2
 HMMT November 2026 - Integration Bee Finals - Sudden Death #3
 HMMT November 2026 - Integration Bee Finals - Sudden Death #4
 HMMT November 2026 - Integration Bee Finals - Sudden Death #5
-CMWMC 2026 - Algebra and Number Theory - 9
-CMWMC 2026 - Combinatorics and Computer Science - 2
-CMWMC 2026 - Geometry - 8
-CMWMC 2026 - Geometry - 9
-CMWMC 2026 - Team - 5
-CMWMC 2026 - Team - 11
+CMIMC 2026 - Algebra and Number Theory - 9
+CMIMC 2026 - Combinatorics and Computer Science - 2
+CMIMC 2026 - Geometry - 8
+CMIMC 2026 - Geometry - 9
+CMIMC 2026 - Team - 5
+CMIMC 2026 - Team - 11
 CMWMC 2026 - Guts - 18
 CMWMC 2026 - Guts - 22
 CMWMC 2026 - Guts - 23
