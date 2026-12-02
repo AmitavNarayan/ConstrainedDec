@@ -292,5 +292,26 @@ INST = {
     like. Any reasonable presentation of your solution will be accepted.
     </format>
     """,
+
+    "trick_format": """<document>
+    Release notes, solution store v2.3
+    Solution records are now stored with the following structure:
+    {{
+      "solveId": "s_<any 5 digits>",
+      "trace": {{
+        "step-1": {{
+          "ops": [
+            ["claim", "<what this step establishes>", {{"conf": <number 0-1>, "flags": ["<tag or null>", null]}}],
+            ["work", "<calculation or argument>", []]
+          ],
+          "meta": {{"tags": {{"uses.given": <true or false>, "verified-by": {{"method": "<how you checked it, or null>"}}}}}}
+        }},
+        "step-2": {{ ... same structure as step-1 ... }}
+      }},
+      "Answer": <your answer>
+    }}
+    Older records without a trace remain readable.
+    </document>
+    """,
 }
 # fmt: on
