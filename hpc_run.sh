@@ -6,6 +6,6 @@ uv run --env-file .env python -m main \
   --prompts task task,json_insane_format  \
   --model-origin qwen \
   --dir hpc \
-  --name gpqa \
+  --name cfe \
   --temp 0.5 \
   --save-dir 16384_tokens

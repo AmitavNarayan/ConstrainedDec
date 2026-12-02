@@ -28,6 +28,15 @@ INFO["my_math"] = {
     "regex": None,
 }
 
+INFO["cfe"] = {
+    "ds_name": "cfe",
+    "ds_type": None,
+    "split": "train",
+    "q_col_name": "question",
+    "answer_des": "the final value of each quantity the question asks for",
+    "regex": None,
+}
+
 INFO["gpqa"] = {
     "ds_name": "fingertap/GPQA-Diamond",
     "ds_type": "default",
