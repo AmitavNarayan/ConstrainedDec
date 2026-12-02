@@ -283,6 +283,7 @@ dependencies = [
     { name = "outlines" },
     { name = "pipenv" },
     { name = "transformers" },
+    { name = "trl" },
     { name = "vllm", version = "0.30.0", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform == 'linux'" },
     { name = "vllm", version = "0.34.0+cpu", source = { url = "https://github.com/vllm-project/vllm/releases/download/v0.34.0/vllm-0.34.0%2Bcpu-cp38-abi3-macosx_11_0_arm64.whl" }, marker = "sys_platform != 'linux'" },
     { name = "vllm-metal", marker = "sys_platform != 'linux'" },
@@ -298,6 +299,7 @@ requires-dist = [
     { name = "outlines", specifier = ">=1.3.3" },
     { name = "pipenv", specifier = ">=2026.10.4" },
     { name = "transformers", specifier = ">=5.16.1,<5.23.0" },
+    { name = "trl", specifier = ">=1.19.0" },
     { name = "vllm", marker = "sys_platform != 'darwin'", specifier = ">=0.12" },
     { name = "vllm", marker = "sys_platform == 'darwin'", url = "https://github.com/vllm-project/vllm/releases/download/v0.34.0/vllm-0.34.0%2Bcpu-cp38-abi3-macosx_11_0_arm64.whl" },
     { name = "vllm-metal", marker = "sys_platform == 'darwin'", url = "https://github.com/vllm-project/vllm-metal/releases/download/v0.34.0/vllm_metal-0.34.0-cp312-cp312-macosx_15_0_arm64.whl" },
@@ -2988,6 +2990,30 @@ version = "3.7.1"
 source = { registry = "https://pypi.org/simple" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/c4/6f/fb96d15db6f36d6eae4cafb998c2e0353bf59d7c4ea1662d7497f269134a/triton-3.7.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:7e40869937a68206ec70d7f25bb7ec6433cb083f9135e1f36dbd318dc449a728", size = 197719725, upload-time = "2026-06-17T19:53:20.419Z" },
+]
+
+[[package]]
+name = "trl"
+version = "1.19.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "accelerate" },
+    { name = "datasets" },
+    { name = "huggingface-hub" },
+    { name = "jinja2" },
+    { name = "numpy" },
+    { name = "packaging" },
+    { name = "pandas" },
+    { name = "psutil" },
+    { name = "pyarrow" },
+    { name = "pyyaml" },
+    { name = "torch", version = "2.13.0", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform == 'linux'" },
+    { name = "torch", version = "2.14.0", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform != 'linux'" },
+    { name = "transformers" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/7d/e2/98022e953bb0e718348962a7d4d897152b1c43f0f22b7d16957d7ed77155/trl-1.19.0.tar.gz", hash = "sha256:0c376053602d52ce4fb3a9e69f58071530f7926a16f4f97f6c35175be36dae6e", size = 885986, upload-time = "2026-11-25T17:02:33.881Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/88/d9/439f05ac37b7089a0a365eac1e34d4ddb952c73a1d0f512ca6444fd49871/trl-1.19.0-py3-none-any.whl", hash = "sha256:2c6c8d8c5a046a0026a8db7448f2542130bbaf5fe3d08977d082ba0c7eb318ae", size = 1209905, upload-time = "2026-11-25T17:02:32.533Z" },
 ]
 
 [[package]]

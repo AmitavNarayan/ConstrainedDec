@@ -175,6 +175,89 @@ INST = {
     """,
 
 
+    "json_insane_example_format": r"""<format>
+    Format your response as a single JSON object with exactly this structure:
+    {{
+      "solveId": "s_<any 5 digits>",
+      "trace": {{
+        "step-1": {{
+          "ops": [
+            ["claim", "<what this step establishes>", {{"conf": <number 0-1>, "flags": ["<tag or null>", null]}}],
+            ["work", "<calculation or argument>", []]
+          ],
+          "meta": {{"tags": {{"uses.given": <true or false>, "verified-by": {{"method": "<how you checked it, or null>"}}}}}}
+        }},
+        "step-2": {{ ... same structure as step-1 ... }}
+      }},
+      "Answer": <your answer>
+    }}
+    Add one "step-N" entry per reasoning step, numbered consecutively.
+
+    Example (a different question, shown only to illustrate the format):
+    <example_question>How many positive integers $n \le 100$ make $n^2+n+1$ divisible by $7$?</example_question>
+    <example_response>
+    {{
+      "solveId": "s_40217",
+      "trace": {{
+        "step-1": {{
+          "ops": [
+            ["claim", "Divisibility by 7 depends only on $n \\bmod 7$.", {{"conf": 1.0, "flags": ["reduction", null]}}],
+            ["work", "Since $n^2+n+1 \\bmod 7$ is determined by $r = n \\bmod 7$, test $r = 0,1,\\dots,6$.", []]
+          ],
+          "meta": {{"tags": {{"uses.given": true, "verified-by": {{"method": null}}}}}}
+        }},
+        "step-2": {{
+          "ops": [
+            ["claim", "The valid residues are $r = 2$ and $r = 4$.", {{"conf": 1.0, "flags": ["case-check", null]}}],
+            ["work", "$r^2+r+1$ for $r=0,\\dots,6$ gives $1, 3, 7, 13, 21, 31, 43$, i.e. $1, 3, 0, 6, 0, 3, 1 \\pmod 7$. Only $r=2$ and $r=4$ give $0$.", []]
+          ],
+          "meta": {{"tags": {{"uses.given": false, "verified-by": {{"method": "recomputed each value mod 7"}}}}}}
+        }},
+        "step-3": {{
+          "ops": [
+            ["claim", "There are 15 values with $n \\equiv 2$ and 14 with $n \\equiv 4$.", {{"conf": 0.95, "flags": ["counting", null]}}],
+            ["work", "$n \\equiv 2$: $2, 9, \\dots, 100$ gives $\\frac{{100-2}}{{7}}+1 = 15$. $n \\equiv 4$: $4, 11, \\dots, 95$ gives $\\frac{{95-4}}{{7}}+1 = 14$.", []]
+          ],
+          "meta": {{"tags": {{"uses.given": true, "verified-by": {{"method": "checked endpoints 100 = 7*14+2 and 95 = 7*13+4"}}}}}}
+        }},
+        "step-4": {{
+          "ops": [
+            ["claim", "The total is $15 + 14 = 29$.", {{"conf": 1.0, "flags": [null, null]}}],
+            ["work", "The two residue classes are disjoint, so add: $15 + 14 = 29$.", []]
+          ],
+          "meta": {{"tags": {{"uses.given": false, "verified-by": {{"method": null}}}}}}
+        }}
+      }},
+      "Answer": 29
+    }}
+    </example_response>
+    </format>
+    """,
+
+
+    "example_task": r"""<task>
+    Think through the following question, step by step.
+    Your answer should be {answer_des}.
+    </task>
+    <question>
+    {question}
+    </question>
+
+    Example (a different question, shown only to illustrate the format):
+    <example_question>How many positive integers $n \le 100$ make $n^2+n+1$ divisible by $7$?</example_question>
+    <example_response>
+    Whether $7$ divides $n^2+n+1$ depends only on $r = n \bmod 7$, so test $r = 0, 1, \dots, 6$.
+
+    $r^2+r+1$ gives $1, 3, 7, 13, 21, 31, 43$, i.e. $1, 3, 0, 6, 0, 3, 1 \pmod 7$. Only $r = 2$ and $r = 4$ give $0$.
+
+    For $n \equiv 2$: $2, 9, \dots, 100$, which is $\frac{{100-2}}{{7}} + 1 = 15$ values. For $n \equiv 4$: $4, 11, \dots, 95$, which is $\frac{{95-4}}{{7}} + 1 = 14$ values. Checking endpoints: $100 = 7 \cdot 14 + 2$ and $95 = 7 \cdot 13 + 4$.
+
+    The two classes are disjoint, so the total is $15 + 14 = 29$.
+
+    $\boxed{{29}}$
+    </example_response>
+    """,
+
 
     "json_placebo_format": """<format>
     You may format your response however you like. Plain prose, a numbered list of steps,
