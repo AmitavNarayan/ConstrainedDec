@@ -1,11 +1,11 @@
 #!/bin/bash
 uv run --env-file .env python -m main \
   --model-name Qwen3-4B-Instruct-2507 \
-  --max-tokens 2048 \
-  --max-model-len 2500 \
+  --max-tokens 16384 \
+  --max-model-len 17000 \
   --prompts task task,json_insane_format  \
   --model-origin qwen \
   --dir hpc \
   --name my_math \
   --temp 0.5 \
-  --save-dir 2048_tokens
+  --save-dir 16384_tokens_my_math
