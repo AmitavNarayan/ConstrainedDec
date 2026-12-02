@@ -153,6 +153,27 @@ INST = {
     </format>
     """,
 
+    "json_insane_scratch_format": """<format>
+    Format your response as a single JSON object with exactly this structure:
+    {{
+      "solveId": "s_<any 5 digits>",
+      "scratch": "free-form working: explore, check, and revise your reasoning in plain prose"
+      "trace": {{
+        "step-1": {{
+          "ops": [
+            ["claim", "<what this step establishes>", {{"conf": <number 0-1>, "flags": ["<tag or null>", null]}}],
+            ["work", "<calculation or argument>", []]
+          ],
+          "meta": {{"tags": {{"uses.given": <true or false>, "verified-by": {{"method": "<how you checked it, or null>"}}}}}}
+        }},
+        "step-2": {{ ... same structure as step-1 ... }}
+      }},
+      "Answer": <your answer>
+    }}
+    Add one "step-N" entry per reasoning step, numbered consecutively.
+    </format>
+    """,
+
 
 
     "json_placebo_format": """<format>
