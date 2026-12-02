@@ -153,6 +153,27 @@ INST = {
     </format>
     """,
 
+    "json_openai_insane_format": """<format>
+    Format your response as a single JSON object with exactly this structure:
+    {{
+      "id": "s_<any 5 digits>",
+      "steps": [
+        {{
+          "step": 1,
+          "explanation": "<what this step establishes>",
+          "output": "<calculation or argument>",
+          "confidence": <number 0-1>, "tags": ["<tag>", ...],
+          "uses_given": <true or false>,
+          "verification": "<how you checked it, or null>"
+        }},
+        {{ ... same structure as step 1 ... }}
+      ],
+      "final_answer": <your answer>
+    }}
+    Add one object to "steps" per reasoning step, numbered consecutively.
+    </format>
+    """,
+
     "json_insane_scratch_format": """<format>
     Format your response as a single JSON object with exactly this structure:
     {{
