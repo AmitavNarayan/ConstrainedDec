@@ -7,5 +7,5 @@ uv run --env-file .env python -m main \
   --model-origin qwen \
   --dir hpc \
   --name my_math \
-  --temp 1.0 \
-  --save-dir temp1.0
+  --temp 0.0 \
+  --save-dir temp0
