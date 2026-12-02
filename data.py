@@ -45,6 +45,14 @@ INFO["gpqa"] = {
     "answer_des": "a single capital letter (A, B, C, or D) corresponding to the correct choice",
     "regex": r"[ABCD]",
 }
+INFO["general365"] = {
+    "ds_name": "meituan-longcat/General365_Public",
+    "ds_type": "default",
+    "split": "test",
+    "q_col_name": "question",
+    "answer_des": "a single final answer: a number, the letter(s) of the correct option(s), or a short text answer",
+    "regex": None,
+}
 
 # fmt: off
 INST = {
