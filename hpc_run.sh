@@ -8,4 +8,4 @@ uv run --env-file .env python -m main \
   --dir hpc \
   --name my_math \
   --temp 0.5 \
-  --save-dir gpqa
+  --save-dir 2048_tokens
