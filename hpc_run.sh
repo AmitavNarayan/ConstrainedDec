@@ -8,4 +8,4 @@ uv run --env-file .env python -m main \
   --dir hpc \
   --name cfe \
   --temp 0.5 \
-  --save-dir 16384_tokens
+  --save-dir 16384_cfe
