@@ -1,8 +1,8 @@
 #!/bin/bash
 uv run --env-file .env python -m main \
   --model-name Qwen3-4B-Instruct-2507 \
-  --max-tokens 8192 \
-  --max-model-len 10000 \
+  --max-tokens 2048 \
+  --max-model-len 2500 \
   --prompts task task,json_insane_format  \
   --model-origin qwen \
   --dir hpc \
