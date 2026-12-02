@@ -9,4 +9,4 @@ uv run --env-file .env python -m main \
   --name my_math \
   --temp 0.5 \
   --save-dir 16384_my_math_example \
-  --num-gpus 2
+  --num-gpus 1
