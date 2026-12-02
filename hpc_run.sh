@@ -8,4 +8,4 @@ uv run --env-file .env python -m main \
   --dir hpc \
   --name gpqa \
   --temp 1.0 \
-  --save-dir 4096_tokens
+  --save-dir temp1.0
