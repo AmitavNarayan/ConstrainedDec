@@ -153,7 +153,7 @@ INST = {
     </format>
     """,
 
-    "json_openai_insane_format": """<format>
+    "json_insane_openai_format": """<format>
     Format your response as a single JSON object with exactly this structure:
     {{
       "id": "s_<any 5 digits>",
