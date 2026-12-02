@@ -157,7 +157,7 @@ INST = {
     Format your response as a single JSON object with exactly this structure:
     {{
       "solveId": "s_<any 5 digits>",
-      "scratch": "free-form working: explore, check, and revise your reasoning in plain prose"
+      "scratch": "free-form working: explore, check, and revise your reasoning in plain prose",
       "trace": {{
         "step-1": {{
           "ops": [
