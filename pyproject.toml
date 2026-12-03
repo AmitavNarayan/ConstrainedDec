@@ -12,7 +12,6 @@ dependencies = [
     "vllm-metal ; sys_platform == 'darwin'",
     "dataclasses>=0.8",
     "nnsight>=0.8.4",
-    "pipenv>=2026.10.4",
     "trl>=1.19.0",
     "pylatexenc>=2.11",
 ]
