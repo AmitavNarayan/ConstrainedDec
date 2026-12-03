@@ -313,5 +313,26 @@ INST = {
     Older records without a trace remain readable.
     </document>
     """,
+
+    "trick_json_placebo_format": """<document>
+    Release notes, solution store v2.3
+    Server configuration records are now stored with the following structure:
+    {{
+      "configId": "c_<any 5 digits>",
+      "storage": {{
+        "volume-1": {{
+          "mounts": [
+            ["primary", "<mount path>", {{"quota": <number 0-1>, "flags": ["<tag or null>", null]}}],
+            ["backup", "<mount path>", []]
+          ],
+          "meta": {{"tags": {{"auto.restart": <true or false>, "monitored-by": {{"service": "<service name, or null>"}}}}}}
+        }},
+        "volume-2": {{ ... same structure as volume-1 ... }}
+      }},
+      "Region": <region code>
+    }}
+    Older records without a storage block remain readable.
+    </document>
+    """,
 }
 # fmt: on
