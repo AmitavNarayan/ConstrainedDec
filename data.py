@@ -354,5 +354,28 @@ INST = {
     Add one "step-N" entry per reasoning step, numbered consecutively.
     </format>
     """,
+
+    "xml_format": """<format>
+    Format your response as a single XML document with exactly this structure:
+    <solve id="s_[any 5 digits]">
+      <trace>
+        <step n="1">
+          <ops>
+            <claim conf="[number 0-1]" flags="[tag or null],null">[what this step establishes]</claim>
+            <work>[calculation or argument]</work>
+          </ops>
+          <meta>
+            <tags uses.given="[true or false]">
+              <verified-by method="[how you checked it, or null]"/>
+            </tags>
+          </meta>
+        </step>
+        <step n="2"> ... same structure as step 1 ... </step>
+      </trace>
+      <Answer>[your answer]</Answer>
+    </solve>
+    Add one <step> entry per reasoning step, numbered consecutively.
+    </format>
+    """,
 }
 # fmt: on
