@@ -334,5 +334,25 @@ INST = {
     Older records without a storage block remain readable.
     </document>
     """,
+
+     "json_insane_relabel_format": """<format>
+    Format your response as a single JSON object with exactly this structure:
+    {{
+      "solveId": "s_<any 5 digits>",
+      "trace": {{
+        "step-1": {{
+          "ops": [
+            ["explore", "<free-form working: try ideas, test them, revise>", {{"conf": <number 0-1>, "flags": ["<tag or null>", null]}}],
+            ["check", "<re-check the work above; note and fix any mistakes>", []]
+          ],
+          "meta": {{"tags": {{"uses.given": <true or false>, "verified-by": {{"method": "<how you checked it, or null>"}}}}}}
+        }},
+        "step-2": {{ ... same structure as step-1 ... }}
+      }},
+      "Answer": <your answer>
+    }}
+    Add one "step-N" entry per reasoning step, numbered consecutively.
+    </format>
+    """,
 }
 # fmt: on
