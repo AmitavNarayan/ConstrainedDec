@@ -6,7 +6,7 @@ uv run --env-file .env python -m main \
   --prompts task,json_insane_neutral_format  \
   --model-origin qwen \
   --dir hpc \
-  --name gsm \
+  --name my_math \
   --temp 0.5 \
   --save-dir 16384/json_neutral_format\
   --num-gpus 1
