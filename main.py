@@ -37,3 +37,5 @@ if __name__ == "__main__":
     gcs = [GenConfig(max_tokens=args.max_tokens, temp=args.temp) for _ in dcs]
     inputs, outputs = gen.generate([dc.prompts() for dc in dcs], gcs)
     save(root, m, dcs, gcs, inputs, outputs, args.save_dir)
+
+    
