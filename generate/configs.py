@@ -4,7 +4,7 @@ import json
 import os
 import time
 from datasets import load_dataset, concatenate_datasets
-from data import *
+from data.info import *
 
 
 @dataclass(frozen=True)
@@ -14,7 +14,6 @@ class ModelConfig:
     max_model_len: int = None
     gpu_mem_util: float = None
     num_gpus: int = 1
-    lora: str = None
 
     @property
     def path(self) -> str:
@@ -29,7 +28,7 @@ class GenConfig:
 
     @property
     def regex(self) -> str | None:
-        return INFO[self.regex_name]["regex"] if self.regex_name else None
+        return DATASETS[self.regex_name]["regex"] if self.regex_name else None
 
 
 @dataclass(frozen=True)
@@ -40,17 +39,17 @@ class PredConfig:
     answer_des: str = None
 
     def __post_init__(self):
-        info = INFO[self.name]
+        ds_info = DATASETS[self.name]
         if self.answer_des is None:
-            object.__setattr__(self, "answer_des", info["answer_des"])
-        ds = load_dataset(info["ds_name"], info["ds_type"], split=info["split"])
+            object.__setattr__(self, "answer_des", ds_info["answer_des"])
+        ds = load_dataset(ds_info["ds_name"], ds_info["ds_type"], split=ds_info["split"])
         if self.max_idx:
             if self.max_idx > 0:
                 ds = ds.select(range(self.max_idx))
             else:
                 ds = concatenate_datasets([ds] * (-self.max_idx))
         object.__setattr__(self, "inst", "".join(INST[msg] for msg in self.msgs))
-        object.__setattr__(self, "qs", list(ds[info["q_col_name"]]))
+        object.__setattr__(self, "qs", list(ds[ds_info["q_col_name"]]))
 
     def prompts(self) -> list[str]:
         return [
@@ -58,17 +57,17 @@ class PredConfig:
         ]
 
 
-def save(root, m, dcs, gcs, inputs, outputs, save_dir: str = None):
-    path = os.path.join(root, save_dir)
+def save( m, pcs, gcs, inputs, outputs, save_dir: str = None):
+    path = os.path.join(GEN_ROOT, save_dir)
     os.makedirs(path, exist_ok=True)
     stamp = time.strftime("%Y-%m-%d_%H-%M-%S")
-    for k, (dc, gc, i, o) in enumerate(zip(dcs, gcs, inputs, outputs, strict=True)):
+    for k, (pc, gc, i, o) in enumerate(zip(pcs, gcs, inputs, outputs, strict=True)):
         name = f"{stamp}-config-{k}.json"
         with open(os.path.join(path, name), "w") as f:
             json.dump(
                 {
                     "Model Config": asdict(m),
-                    "Data Config": asdict(dc),
+                    "Pred Config": asdict(pc),
                     "Generation Config": asdict(gc),
                 },
                 f,

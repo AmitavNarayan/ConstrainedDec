@@ -1,4 +1,4 @@
-from configs import *
+from generate.configs import *
 from vllm import LLM, SamplingParams
 from vllm.sampling_params import StructuredOutputsParams
 import random

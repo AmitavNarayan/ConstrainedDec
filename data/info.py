@@ -5,9 +5,10 @@ ORIGINS = {
     "qwen": "Qwen/",
     "scratch": "/scratch/an4245/",
 }
+GEN_ROOT = "generate/runs/"
+INTERP_ROOT = "interpret/runs/"
 
-
-INFO = {
+DATASETS = {
     "gsm": {
         "ds_name": "apple/GSM-Symbolic",
         "ds_type": "main",
@@ -17,9 +18,9 @@ INFO = {
         "regex": r"-?\d+(\.\d+)?",
     }
 }
-INFO["gsm_p1"] = {**INFO["gsm"], "ds_type": "p1"}
-INFO["gsm_p2"] = {**INFO["gsm"], "ds_type": "p2"}
-INFO["my_math"] = {
+DATASETS["gsm_p1"] = {**DATASETS["gsm"], "ds_type": "p1"}
+DATASETS["gsm_p2"] = {**DATASETS["gsm"], "ds_type": "p2"}
+DATASETS["my_math"] = {
     "ds_name": "my_math",
     "ds_type": None,
     "split": "train",
@@ -28,7 +29,7 @@ INFO["my_math"] = {
     "regex": None,
 }
 
-INFO["cfe"] = {
+DATASETS["cfe"] = {
     "ds_name": "cfe",
     "ds_type": None,
     "split": "train",
@@ -37,7 +38,7 @@ INFO["cfe"] = {
     "regex": None,
 }
 
-INFO["gpqa"] = {
+DATASETS["gpqa"] = {
     "ds_name": "fingertap/GPQA-Diamond",
     "ds_type": "default",
     "split": "test",
@@ -45,7 +46,7 @@ INFO["gpqa"] = {
     "answer_des": "a single capital letter (A, B, C, or D) corresponding to the correct choice",
     "regex": r"[ABCD]",
 }
-INFO["general365"] = {
+DATASETS["general365"] = {
     "ds_name": "meituan-longcat/General365_Public",
     "ds_type": "default",
     "split": "test",

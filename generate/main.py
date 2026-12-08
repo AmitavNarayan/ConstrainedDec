@@ -1,12 +1,9 @@
 import argparse
-from configs import *
-from generator import Generator
-
-DIRS = {"home": "runs/", "hpc": "/scratch/an4245/runs"}
+from generate.configs import *
+from generate.generator import Generator
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--dir", default="home", choices=DIRS)
     parser.add_argument("--prompts", nargs="+", default=["task"])
     parser.add_argument("--max-val", type=int)
     parser.add_argument("--model-name", default="OLMo-2-1124-7B-Instruct")
@@ -20,22 +17,21 @@ if __name__ == "__main__":
     parser.add_argument("--save-dir", default="")
     args = parser.parse_args()
 
-    root = DIRS[args.dir]
-    m = ModelConfig(
+
+    mc = ModelConfig(
         origin=args.model_origin,
         name=args.model_name,
         max_model_len=args.max_model_len,
         num_gpus=args.num_gpus,
         gpu_mem_util=args.gpu_mem_util,
     )
-
-    gen = Generator(m)
-    dcs = [
+    pcs = [
         PredConfig(p.split(","), name=args.name, max_idx=args.max_val)
         for p in args.prompts
     ]
-    gcs = [GenConfig(max_tokens=args.max_tokens, temp=args.temp) for _ in dcs]
-    inputs, outputs = gen.generate([dc.prompts() for dc in dcs], gcs)
-    save(root, m, dcs, gcs, inputs, outputs, args.save_dir)
+    gen = Generator(mc)
 
-    
+    gcs = [GenConfig(max_tokens=args.max_tokens, temp=args.temp) for _ in pcs]
+    inputs, outputs = gen.generate([pc.prompts() for pc in pcs], gcs)
+
+    save(mc, pcs, gcs, inputs, outputs, args.save_dir)
