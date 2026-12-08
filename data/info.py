@@ -21,7 +21,7 @@ DATASETS = {
 DATASETS["gsm_p1"] = {**DATASETS["gsm"], "ds_type": "p1"}
 DATASETS["gsm_p2"] = {**DATASETS["gsm"], "ds_type": "p2"}
 DATASETS["my_math"] = {
-    "ds_name": "my_math",
+    "ds_name": "data/my_math",
     "ds_type": None,
     "split": "train",
     "q_col_name": "question",
@@ -30,7 +30,7 @@ DATASETS["my_math"] = {
 }
 
 DATASETS["cfe"] = {
-    "ds_name": "cfe",
+    "ds_name": "data/cfe",
     "ds_type": None,
     "split": "train",
     "q_col_name": "question",
