@@ -10,5 +10,5 @@ for model in Qwen3-4B-Base Qwen3-4B-Instruct-2507; do
     --name my_math \
     --temp 0.5 \
     --gpu-mem-util 0.9 \
-    --max-val 50
+    --max-val -4
 done
