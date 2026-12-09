@@ -4,7 +4,7 @@ from vllm.sampling_params import StructuredOutputsParams
 import random
 
 MAX_SEED = 2**32 - 1
-
+STOP = ["</response>", "</example_response>", "<example_question>", "<task>"] 
 
 class Generator:
     def __init__(self, m: ModelConfig):
@@ -19,26 +19,17 @@ class Generator:
 
     def generate(self, msg_contents: list[list[str]], gcs: list[GenConfig]):
         inputs = [[[{"role": "user", "content": c}] for c in mc] for mc in msg_contents]
-        params = [
-            SamplingParams(
+        outputs = []
+        for mc, inp, g in zip(msg_contents, inputs, gcs, strict=True):  # CHANGED: one vLLM call per condition
+            raw = mc[0].endswith("<response>\n")  # CHANGED: only base_* conditions end with an open <response>
+            params = SamplingParams(
                 temperature=g.temp,
                 max_tokens=g.max_tokens,
                 structured_outputs=(
                     StructuredOutputsParams(regex=g.regex) if g.regex else None
                 ),
+                stop=STOP if raw else None,  # CHANGED
             )
-            for g in gcs
-        ]
-        flat_inputs = [msg for group in inputs for msg in group]
-        flat_params = [
-            p for p, mc in zip(params, msg_contents, strict=True) for _ in mc
-        ]
-        raw_outputs = [
-            r.outputs[0].text
-            for r in self.llm.chat(flat_inputs, sampling_params=flat_params)
-        ]
-        outputs, start = [], 0
-        for mc in msg_contents:
-            outputs.append(raw_outputs[start : start + len(mc)])
-            start += len(mc)
+            results = self.llm.generate(mc, params) if raw else self.llm.chat(inp, sampling_params=params)  # CHANGED: raw text, no chat template
+            outputs.append([r.outputs[0].text for r in results])
         return inputs, outputs

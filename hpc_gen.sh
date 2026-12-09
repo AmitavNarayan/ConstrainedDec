@@ -1,13 +1,14 @@
 #!/bin/bash
-uv run --env-file .env python -B -W ignore -m generate.main \
-  --model-name Qwen3-4B-Instruct-2507 \
-  --max-tokens 16384 \
-  --max-model-len 17000 \
-  --prompts task task,json_placebo_format task,json_insane_format  \
-  --model-origin qwen \
-  --name my_math \
-  --temp 0.5 \
-  --save-dir 16384/my_math \
-  --max-val 10 \
-  --num-gpus 1 
-
+export PYTHONDONTWRITEBYTECODE=1
+for model in Qwen3-4B-Base Qwen3-4B-Instruct-2507; do
+  uv run --env-file .env python -W ignore -m generate.main \
+    --model-name $model \
+    --model-origin qwen \
+    --max-tokens 16384 \
+    --max-model-len 20000 \
+    --prompts task,base_cot_format task,base_json_insane_format \
+    --name my_math \
+    --temp 0.5 \
+    --gpu-mem-util 0.9 \
+    --max-val 50
+done
