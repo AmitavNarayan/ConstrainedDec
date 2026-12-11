@@ -5,16 +5,15 @@
         "max_model_len": 6000,
         "gpu_mem_util": 0.75,
         "num_gpus": 1,
-        "lora": 0,
+        "lora": null,
         "thinking": false
     },
     "Data Config": {
         "msgs": [
-            "task",
-            "json_insane_format"
+            "task"
         ],
         "name": "gpqa",
-        "max_idx": -50,
+        "max_idx": 100,
         "answer_des": "a single capital letter (A, B, C, or D) corresponding to the correct choice"
     },
     "Generation Config": {
