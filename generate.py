@@ -17,7 +17,7 @@ class Generator:
             seed=random.randint(0, MAX_SEED),
             enable_lora = m.lora is not None
         )
-        self.lora = LoRARequest(m.lora_path, m.lora, m.lora_path) if m.lora is not None else None
+        self.lora = LoRARequest(m.lora_path, m.lora + 1, m.lora_path) if m.lora is not None else None
         self.chat = lambda inputs, params: self.llm.chat(inputs, sampling_params=params, lora_request=self.lora, chat_template_kwargs={"enable_thinking": m.thinking})
 
     def generate(self, msg_contents: list[list[str]], gcs: list[GenConfig]):
