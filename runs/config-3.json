@@ -1,0 +1,25 @@
+{
+    "Model Config": {
+        "name": "Qwen3-4B-4bit-DWQ",
+        "origin": "mlx",
+        "max_model_len": 6000,
+        "gpu_mem_util": 0.75,
+        "num_gpus": 1,
+        "lora": 3,
+        "thinking": false
+    },
+    "Data Config": {
+        "msgs": [
+            "task",
+            "json_insane_format"
+        ],
+        "name": "gpqa",
+        "max_idx": -50,
+        "answer_des": "a single capital letter (A, B, C, or D) corresponding to the correct choice"
+    },
+    "Generation Config": {
+        "max_tokens": 4096,
+        "temp": 0.0,
+        "regex_name": null
+    }
+}

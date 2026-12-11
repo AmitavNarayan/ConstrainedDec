@@ -1,0 +1,1 @@
+{"base_origin": "mlx", "base_name": "Qwen3-4B-4bit-DWQ", "train_paths": ["two.json"], "lr": 2e-06, "rank": 8, "scale": 20.0, "dropout": 0.0, "num_layers": -1, "keys": ["self_attn.q_proj", "self_attn.k_proj", "self_attn.v_proj", "self_attn.o_proj", "mlp.gate_proj", "mlp.up_proj", "mlp.down_proj"], "num_epochs": 1, "max_len": 8192, "num_samples": 2, "idx": 4}

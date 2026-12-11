@@ -8,13 +8,15 @@ ORIGINS = {
 GEN_ROOT = "runs"
 LORA_DATA = "train_data"
 LORA_ADAPTERS = "adapters-{idx}"
-LORA_KEYS = ["self_attn.q_proj",
+LORA_KEYS = [
+    "self_attn.q_proj",
     "self_attn.k_proj",
     "self_attn.v_proj",
     "self_attn.o_proj",
     "mlp.gate_proj",
     "mlp.up_proj",
-    "mlp.down_proj"]
+    "mlp.down_proj",
+]
 
 INFO = {
     "gsm": {

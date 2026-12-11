@@ -6,7 +6,7 @@ uv run --env-file .env python -W ignore -m main gen \
   --m.origin mlx \
   --m.max-model-len 6000 \
   --m.gpu-mem-util 0.75 \
-  --m.lora 1 \
+  --m.lora 4 \
   --gc.max-tokens 4096 \
   --gc.temp 0.0 \
   --prompts task,json_insane_format \

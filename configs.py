@@ -7,6 +7,7 @@ from datasets import load_dataset, concatenate_datasets
 from constants import *
 import math
 
+
 @dataclass(frozen=True)
 class LoraConfig:
     base_origin: str = "mlx"
@@ -22,25 +23,23 @@ class LoraConfig:
     max_len: int = math.inf
     num_samples: int = math.inf
     idx: int = None
-   
 
     def __post_init__(self):
         if self.idx is None:
-            indices = [int(f.split("-")[-1]) for f in os.listdir(".") if "adapters" in f]
-            object.__setattr__(self, "idx", max(indices, default=-1) + 1 )
-        if self.keys is None: 
+            indices = [
+                int(f.split("-")[-1]) for f in os.listdir(".") if "adapters" in f
+            ]
+            object.__setattr__(self, "idx", max(indices, default=-1) + 1)
+        if self.keys is None:
             object.__setattr__(self, "keys", LORA_KEYS)
 
-        
     @property
     def base_path(self) -> str:
         return ORIGINS[self.base_origin] + self.base_name
 
-
     @property
     def train_files(self) -> list[str]:
         return [os.path.join(LORA_DATA, f) for f in self.train_paths]
-    
 
     @property
     def save_dirs(self):
@@ -50,7 +49,6 @@ class LoraConfig:
         lora_path = os.path.join(new_dir, "lora.json")
         os.makedirs(new_dir, exist_ok=True)
         return weight_path, config_path, lora_path
-
 
 
 @dataclass(frozen=True)
@@ -103,22 +101,32 @@ class PredConfig:
         info = INFO[self.name]
         ds = load_dataset(info["ds_name"], info["ds_type"], split=info["split"])
         if self.max_idx:
-            ds = ds.select(range(self.max_idx)) if self.max_idx > 0 else ds.select(range(len(ds) + self.max_idx, len(ds)))
+            ds = (
+                ds.select(range(self.max_idx))
+                if self.max_idx > 0
+                else ds.select(range(len(ds) + self.max_idx, len(ds)))
+            )
         return list(ds[info["q_col_name"]])
 
     def prompts(self) -> list[str]:
-        return [self.inst.format(answer_des=self.answer_des, question=q) for q in self.qs]
+        return [
+            self.inst.format(answer_des=self.answer_des, question=q) for q in self.qs
+        ]
 
 
 def save(m, dcs, gcs, inputs, outputs, save_dir: str):
     path = os.path.join(GEN_ROOT, save_dir)
     os.makedirs(path, exist_ok=True)
-    indices = [int(f.removesuffix(".json").split("-")[-1]) for f in os.listdir(path) if ".json" in f]
+    indices = [
+        int(f.removesuffix(".json").split("-")[-1])
+        for f in os.listdir(path)
+        if ".json" in f
+    ]
     start = max(indices, default=-1) + 1
 
     for k, (dc, gc, i, o) in enumerate(zip(dcs, gcs, inputs, outputs, strict=True)):
         name = f"config-{start + k}.json"
-        
+
         with open(os.path.join(path, name), "w") as f:
             json.dump(
                 {
@@ -129,7 +137,7 @@ def save(m, dcs, gcs, inputs, outputs, save_dir: str):
                 f,
                 indent=INDENT,
             )
-            
+
         with open(os.path.join(path, name.replace("config-", "io-")), "w") as f:
             json.dump(
                 {
