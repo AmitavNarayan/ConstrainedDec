@@ -1,15 +1,15 @@
 #!/bin/bash
 export PYTHONDONTWRITEBYTECODE=1
-for run in 1 2 3 4; do
-  for model in Qwen3-4B-Base Qwen3-4B-Instruct-2507; do
-    uv run --env-file .env python -W ignore -m generate.main \
-      --model-name $model \
-      --model-origin qwen \
-      --max-tokens 16384 \
-      --max-model-len 20000 \
-      --prompts task,base_cot_format task,base_json_insane_format \
-      --name my_math \
-      --temp 0.5 \
-      --gpu-mem-util 0.9
-  done
-done
+export GLOO_SOCKET_IFNAME=lo0
+uv run --env-file .env python -W ignore -m main gen \
+  --m.name Qwen3-4B-4bit-DWQ \
+  --m.origin mlx \
+  --m.max-model-len 6000 \
+  --m.gpu-mem-util 0.75 \
+  --m.lora 0 \
+  --gc.max-tokens 4096 \
+  --gc.temp 0.0 \
+  --prompts task,json_insane_format \
+  --name gpqa \
+  --max-val -50
+find . -name .DS_Store -delete
