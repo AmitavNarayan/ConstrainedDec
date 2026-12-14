@@ -9,9 +9,9 @@ RUNS = "runs"
 
 # Which prompt format each run used.
 #   "cot"              free-form reasoning (no format requested)
-#   "record"           the claim/work step-trace JSON (one_prompt / json_format)
-#   "reasoning_format" the task/analysis/workbench JSON
-RUN_FORMATS = {"0": "cot", "1": "record", "2": "record"}
+#   "record"           the work/claim step-trace JSON (one_prompt / json_format)
+#   "reasoning_format" the task/analysis/claimbench JSON
+RUN_FORMATS = {"0": "cot", "1": "record"}
 
 
 # ==========================================================================
@@ -56,7 +56,7 @@ def extract_final_answer(text):
 #   parses   : the whole output is one JSON object (a ```json fence is allowed)
 #   lenient  : parses AND has the right keys/types; lists may be any length
 #   strict   : lenient AND lists match the template literally
-#              (record: each step's ops is exactly [claim, work], flags is [tag|null, null])
+#              (record: each step's ops is exactly [work, claim], flags is [tag|null, null])
 # Compliance is independent of whether the answer is correct.
 
 FENCE = re.compile(r"^\s*```(?:json)?\s*(.*?)\s*```\s*$", re.S)
@@ -96,7 +96,7 @@ def keys_exact(d, required, where, errs):
 
 
 def check_record(obj, strict, answer_ok):
-    """claim/work step-trace format (one_prompt / json_format)."""
+    """work/claim step-trace format (one_prompt / json_format)."""
     errs = []
     if not keys_exact(obj, ["solveId", "trace", "Answer"], "top", errs):
         return errs
@@ -123,22 +123,22 @@ def check_record(obj, strict, answer_ok):
         if not isinstance(ops, list) or not ops:
             errs.append("ops: missing/empty")
         else:
-            if strict and [o[0] if isinstance(o, list) and o else None for o in ops] != ["claim", "work"]:
-                errs.append("ops: not exactly [claim, work]")
+            if strict and [o[0] if isinstance(o, list) and o else None for o in ops] != ["work", "claim"]:
+                errs.append("ops: not exactly [work, claim]")
             for op in ops:
-                if not (isinstance(op, list) and len(op) == 3 and op[0] in ("claim", "work")
+                if not (isinstance(op, list) and len(op) == 3 and op[0] in ("work", "claim")
                         and isinstance(op[1], str)):
-                    errs.append("op: not [claim|work, text, extras]")
-                elif op[0] == "claim":
+                    errs.append("op: not [work|claim, text, extras]")
+                elif op[0] == "work":
                     x = op[2]
                     if not (isinstance(x, dict) and set(x) == {"conf", "flags"}
                             and is_num01(x["conf"]) and isinstance(x["flags"], list)
                             and all(is_str_or_null(f) for f in x["flags"])):
-                        errs.append("claim: extras not {conf 0-1, flags[]}")
+                        errs.append("work: extras not {conf 0-1, flags[]}")
                     elif strict and not (len(x["flags"]) == 2 and x["flags"][1] is None):
-                        errs.append("claim: flags not [tag|null, null]")
+                        errs.append("work: flags not [tag|null, null]")
                 elif not (isinstance(op[2], list) and not (strict and op[2])):
-                    errs.append("work: extras not []")
+                    errs.append("claim: extras not []")
 
         tags = step.get("meta", {}).get("tags") if isinstance(step.get("meta"), dict) else None
         if not (isinstance(tags, dict) and set(tags) == {"uses.given", "verified-by"}
@@ -153,9 +153,9 @@ def check_record(obj, strict, answer_ok):
 
 
 def check_reasoning(obj, strict, answer_ok):
-    """task / analysis / workbench / consistency_check format."""
+    """task / analysis / claimbench / consistency_check format."""
     errs = []
-    if not keys_exact(obj, ["task", "analysis", "workbench", "consistency_check", "Answer"], "top", errs):
+    if not keys_exact(obj, ["task", "analysis", "claimbench", "consistency_check", "Answer"], "top", errs):
         return errs
     if not isinstance(obj.get("task"), str):
         errs.append("task: not a string")
@@ -166,14 +166,14 @@ def check_reasoning(obj, strict, answer_ok):
         for k in ("knowns", "unknowns", "constraints"):
             if not (isinstance(a.get(k), list) and all(isinstance(s, str) for s in a[k])):
                 errs.append(f"analysis.{k}: not a list of strings")
-    wb = obj.get("workbench")
+    wb = obj.get("claimbench")
     if not (isinstance(wb, list) and wb):
-        errs.append("workbench: missing/empty")
+        errs.append("claimbench: missing/empty")
     else:
         for e in wb:
-            if keys_exact(e, ["rule", "transformation", "intermediate_state"], "workbench[]", errs):
+            if keys_exact(e, ["rule", "transformation", "intermediate_state"], "claimbench[]", errs):
                 if not all(isinstance(e.get(k), str) for k in ("rule", "transformation", "intermediate_state")):
-                    errs.append("workbench[]: values not strings")
+                    errs.append("claimbench[]: values not strings")
     cc = obj.get("consistency_check")
     if keys_exact(cc, ["applicable", "test", "outcome"], "consistency_check", errs):
         if not isinstance(cc.get("applicable"), bool):

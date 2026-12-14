@@ -8,6 +8,6 @@ uv run --env-file .env python -W ignore -m main gen \
   --m.gpu-mem-util 0.75 \
   --gc.max-tokens 8192 \
   --gc.temp 0.5 \
-  --prompts task one_prompt task,json_format \
+  --prompts task task,sample_format \
   --name gpqa 
 find . -name .DS_Store -delete

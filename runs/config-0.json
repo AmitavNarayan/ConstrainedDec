@@ -18,7 +18,7 @@
     },
     "Generation Config": {
         "max_tokens": 8192,
-        "temp": 0.0,
+        "temp": 0.5,
         "regex_name": null
     }
 }

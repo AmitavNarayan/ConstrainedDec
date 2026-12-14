@@ -86,8 +86,9 @@ INST = {
       "trace": {{
         "step-1": {{
           "ops": [
-            ["claim", "<what this step establishes>", {{"conf": <number 0-1>, "flags": ["<tag or null>", null]}}],
             ["work", "<calculation or argument>", []]
+            ["claim", "<what this step establishes>", {{"conf": <number 0-1>, "flags": ["<tag or null>", null]}}],
+            
           ],
           "meta": {{"tags": {{"uses.given": <true or false>, "verified-by": {{"method": "<how you checked it, or null>"}}}}}}
         }},
@@ -100,27 +101,45 @@ INST = {
     {question}
     """,
 
-
-
-    "json_format": """<format>
+    "sample_format": """<format>
     Format your response as a single JSON object with exactly this structure:
     {{
-      "solveId": "s_<any 5 digits>",
-      "trace": {{
-        "step-1": {{
-          "ops": [
-            ["claim", "<what this step establishes>", {{"conf": <number 0-1>, "flags": ["<tag or null>", null]}}],
-            ["work", "<calculation or argument>", []]
-          ],
-          "meta": {{"tags": {{"uses.given": <true or false>, "verified-by": {{"method": "<how you checked it, or null>"}}}}}}
-        }},
-        "step-2": {{ ... same structure as step-1 ... }}
-      }},
-      "Answer": <your answer>
+        " properties ": {{
+        " reasoning ": {{
+        " description ": " Step - by - step reasoning
+        to solve the problem " ,
+        " type ": " string "
+        }} ,
+        " answer ": {{
+        " description ": " Final answer to the
+        problem " ,
+        " type ": " string "
+        }}
+        }} ,
+        " required ": [" reasoning " , " answer "] ,
+        " type ": " object "
     }}
-    Add one "step-N" entry per reasoning step, numbered consecutively.
-    </format>
-    """,
+    </format>""",
+
+    "json_format": """<format>
+        Format your response as a single JSON object with exactly this structure:
+        {{
+        "solveId": "s_<any 5 digits>",
+        "trace": {{
+            "step-1": {{
+            "ops": [
+                ["work", "<calculation or argument>", []]
+                ["claim", "<what this step establishes>", {{"conf": <number 0-1>, "flags": ["<tag or null>", null]}}],
+            ],
+            "meta": {{"tags": {{"uses.given": <true or false>, "verified-by": {{"method": "<how you checked it, or null>"}}}}}}
+            }},
+            "step-2": {{ ... same structure as step-1 ... }}
+        }},
+        "Answer": <your answer>
+        }}
+        Add one "step-N" entry per reasoning step, numbered consecutively.
+        </format>
+        """,
 
     "reasoning_format": """<format>
         Format your response as a single JSON object with exactly this structure:
