@@ -7,13 +7,13 @@ def gen(
     gc: GenConfig = GenConfig(),
     prompts: tuple[str, ...] = ("task",),
     name: str = "gsm",
-    max_val: int | None = None,
+    max_idx: list[int] = None,
     save_dir: str = "",
 ):
     from generate import Generator
 
     gen = Generator(m)
-    dcs = [PredConfig(p.split(","), name=name, max_idx=max_val) for p in prompts]
+    dcs = [PredConfig(p.split(","), name=name, max_idx=max_idx) for p in prompts]
     gcs = [gc for _ in dcs]
     inputs, outputs = gen.generate([dc.prompts() for dc in dcs], gcs)
     save(m, dcs, gcs, inputs, outputs, save_dir)

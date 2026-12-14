@@ -20,7 +20,7 @@ LORA_KEYS = [
 
 INFO = {
     "gsm": {
-        "ds_name": "apple/GSM-Symbolic",
+        "ds_path": "apple/GSM-Symbolic",
         "ds_type": "main",
         "split": "test",
         "q_col_name": "question",
@@ -31,7 +31,7 @@ INFO = {
 INFO["gsm_p1"] = {**INFO["gsm"], "ds_type": "p1"}
 INFO["gsm_p2"] = {**INFO["gsm"], "ds_type": "p2"}
 INFO["my_math"] = {
-    "ds_name": "my_math",
+    "ds_path": "data/my_math",
     "ds_type": None,
     "split": "train",
     "q_col_name": "question",
@@ -40,7 +40,7 @@ INFO["my_math"] = {
 }
 
 INFO["cfe"] = {
-    "ds_name": "cfe",
+    "ds_path": "cfe",
     "ds_type": None,
     "split": "train",
     "q_col_name": "question",
@@ -49,7 +49,7 @@ INFO["cfe"] = {
 }
 
 INFO["gpqa"] = {
-    "ds_name": "fingertap/GPQA-Diamond",
+    "ds_path": "fingertap/GPQA-Diamond",
     "ds_type": "default",
     "split": "test",
     "q_col_name": "question",
@@ -57,7 +57,7 @@ INFO["gpqa"] = {
     "regex": r"[ABCD]",
 }
 INFO["general365"] = {
-    "ds_name": "meituan-longcat/General365_Public",
+    "ds_path": "meituan-longcat/General365_Public",
     "ds_type": "default",
     "split": "test",
     "q_col_name": "question",
@@ -68,12 +68,6 @@ INFO["general365"] = {
 # fmt: off
 INST = {
 
-    "format": """<format>
-    Format your response exactly as follows:
-    Reason: <your reasoning>
-    Answer: <your answer>
-    </format>
-    """,
 
     "task": """<task>
     Think through the following question, step by step.
@@ -84,24 +78,31 @@ INST = {
     </question>
     """,
 
+    "one_prompt": 
+    """The following template is a guide to help you structure your thinking; your thinking should be in the style
+    described by the template, and your final answer should be {answer_des}.
+    {{
+      "solveId": "s_<any 5 digits>",
+      "trace": {{
+        "step-1": {{
+          "ops": [
+            ["claim", "<what this step establishes>", {{"conf": <number 0-1>, "flags": ["<tag or null>", null]}}],
+            ["work", "<calculation or argument>", []]
+          ],
+          "meta": {{"tags": {{"uses.given": <true or false>, "verified-by": {{"method": "<how you checked it, or null>"}}}}}}
+        }},
+        "step-2": {{ ... same structure as step-1 ... }}
+        "step-3": {{ ... same structure as step-1 and step-2 ... }}
+      }},
+      "Answer": <your answer>
+    }}
+    Making sure you use the template to structure your thinking, answer the following question. 
+    {question}
+    """,
+
+
 
     "json_format": """<format>
-    Format your response as a JSON object, exactly as follows:
-    {{"Reason": "<your reasoning>", "Answer": <your answer>}}
-    </format>
-    """,
-
-
-     "json_hard_format": """<format>
-    Format your response as a JSON object, exactly as follows:
-    {{"Reason": "<your reasoning>", 
-    "Units": "<any units required>", 
-    "Question": "<the question, restated>",
-    "Answer": "<your answer>"}}
-    </format>
-    """,
-
-    "json_insane_format": """<format>
     Format your response as a single JSON object with exactly this structure:
     {{
       "solveId": "s_<any 5 digits>",
@@ -121,7 +122,37 @@ INST = {
     </format>
     """,
 
-  
+    "reasoning_format": """<format>
+        Format your response as a single JSON object with exactly this structure:
+        {{
+        "task": "<mathematical question>",
+        "analysis": {{
+            "objective": "<what must be solved>",
+            "knowns": ["<given quantities or conditions>"],
+            "unknowns": ["<quantities to determine>"],
+            "constraints": ["<relevant mathematical restrictions>"]
+        }},
+        "workbench": [
+            {{
+            "rule": "<mathematical rule or insight being applied>",
+            "transformation": "<how the current expression or problem changes>",
+            "intermediate_state": "<state of the problem after this transformation>"
+            }}
+        ],
+        "consistency_check": {{
+            "applicable": <true or false>,
+            "test": "<substitution, alternative derivation, or other check>",
+            "outcome": "<result of the check>"
+        }},
+        "Answer": "<final answer>"
+        }}
+        Use one workbench entry for each meaningful mathematical transformation.
+        Order entries according to the actual solution process.
+        Include sufficient intermediate states to make the derivation reproducible.
+        Only include constraints that are relevant to the problem.
+        If an independent verification is not possible, explain why in consistency_check.
+        </format>
+        """,
 
     
 }

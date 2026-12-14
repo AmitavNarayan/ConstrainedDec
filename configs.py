@@ -85,7 +85,7 @@ class GenConfig:
 class PredConfig:
     msgs: list[str]
     name: str = "gsm"
-    max_idx: int = None
+    max_idx: list[int] = None
     answer_des: str = None
 
     def __post_init__(self):
@@ -99,13 +99,10 @@ class PredConfig:
     @property
     def qs(self) -> list[str]:
         info = INFO[self.name]
-        ds = load_dataset(info["ds_name"], info["ds_type"], split=info["split"])
+        ds = load_dataset(info["ds_path"], info["ds_type"], split=info["split"])
         if self.max_idx:
-            ds = (
-                ds.select(range(self.max_idx))
-                if self.max_idx > 0
-                else ds.select(range(len(ds) + self.max_idx, len(ds)))
-            )
+            s = slice(self.max_idx[0], None) if len(self.max_idx) == 1 and self.max_idx[0] < 0 else slice(*self.max_idx)
+            ds = ds.select(range(*s.indices(len(ds))))
         return list(ds[info["q_col_name"]])
 
     def prompts(self) -> list[str]:
